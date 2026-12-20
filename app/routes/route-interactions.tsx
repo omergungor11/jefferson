@@ -12,7 +12,7 @@ import type { ReferenceRoute } from './route-page';
 function MediaDialog({ media, close }: { media: Media; close: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [failed, setFailed] = useState(false);
-  const [source, setSource] = useState(media.src);
+  const source = media.src;
 
   useEffect(() => {
     const element = dialog.current;
@@ -26,10 +26,7 @@ function MediaDialog({ media, close }: { media: Media; close: () => void }) {
   }, []);
 
   function retry() {
-    const original = new URLSearchParams(new URL(media.src).hash.slice(1)).get('sanity');
-    if (source === media.src && original) {
-      setSource(`https://cdn.sanity.io/files/${original}`);
-    } else setFailed(true);
+    setFailed(true);
   }
 
   return (

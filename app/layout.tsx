@@ -5,8 +5,8 @@ import { SiteShell } from './site-shell';
 import SiteTransition from './site-transition';
 
 export const metadata: Metadata = {
-  title: { default: 'Justin Jefferson', template: '%s · Justin Jefferson' },
-  description: 'Explore the world of Justin Jefferson, on and off the field.',
+  title: { default: 'Marcus Vale', template: '%s · Marcus Vale' },
+  description: 'A fictional concept study: explore the world of Marcus Vale, on and off the field.',
   icons: { icon: '/home/logo.svg' },
 };
 

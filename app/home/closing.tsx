@@ -94,7 +94,7 @@ export default function HomeClosing() {
 
   return (
     <section className="make-a-play" data-section="make-a-play" data-theme="tone-light" ref={section}>
-      <h2 className="display"><span>18 is gonna go out there</span><span>and make a play</span></h2>
+      <h2 className="display"><span>27 is gonna go out there</span><span>and make a play</span></h2>
       <div className="play-rail" onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerEnd} onPointerCancel={pointerEnd} onLostPointerCapture={pointerEnd}
         onPointerLeave={(event) => { if (!event.currentTarget.hasPointerCapture(event.pointerId)) pointerEnd(event); }}
         onClickCapture={(event) => {
@@ -121,7 +121,7 @@ export default function HomeClosing() {
                   <Link prefetch={false} className="play-card" key={caption} href={href} aria-label={caption} tabIndex={copy === 1 ? -1 : undefined} draggable={false} style={style}>
                     <span className="play-photo">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={`${src}?w=650&fm=webp&q=82`} alt="" width="480" height="640" loading="lazy" decoding="async" draggable={false} />
+                      <img src={src} alt="" width="480" height="640" loading="lazy" decoding="async" draggable={false} />
                       <span className="play-caption">{caption}<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
                     </span>
                   </Link>

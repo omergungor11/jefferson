@@ -15,14 +15,14 @@ export default function Inquiries() {
       <section className="inquiries-page" data-inquiries-page data-tone="dark">
         <p className="display inquiries-title" aria-hidden="true">Inquiries</p>
         <div className="inquiries-content">
-          <h1 className="display inquiries-headline">Partner with Justin</h1>
+          <h1 className="display inquiries-headline">Partner with Marcus</h1>
           <div className="inquiries-cards">
             {contacts.map(({ title, email, subject, details }) => (
-              <a className="inquiry-card" key={email} href={`mailto:${email}@jjettas.com?subject=${encodeURIComponent(`${subject} Inquiry for `)}`}>
+              <a className="inquiry-card" key={email} href={`mailto:hello@marcusvale.example?subject=${encodeURIComponent(`${subject} Inquiry for `)}`}>
                 <div className="inquiry-card-copy">
                   <span className="label-sm">Details</span>
                   <h2 className="heading">{title}</h2>
-                  <span className="inquiry-email">{email}@<wbr />jjettas.com</span>
+                  <span className="inquiry-email">hello@<wbr />marcusvale.example</span>
                 </div>
                 <div className="inquiry-card-bottom">
                   <p>{details}</p>

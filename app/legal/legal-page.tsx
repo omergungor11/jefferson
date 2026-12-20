@@ -14,7 +14,7 @@ export default function LegalPage({ title, intro, sections }: LegalPageProps) {
         <div className="legal-inner">
           <p className="label-sm legal-label">Legal</p>
           <h1 className="display">{title}</h1>
-          <p className="legal-date">Last updated September 1, 2026</p>
+          <p className="legal-date">Concept study, no data collected</p>
           <div className="legal-content">
             <p>{intro}</p>
             {sections.map(([heading, content]) => (

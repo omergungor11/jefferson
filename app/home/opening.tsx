@@ -27,7 +27,7 @@ const phone = {
   photosEnd: 1.9,
 };
 
-const imageSize = (src: string, width: number) => `${src}${src.includes("?") ? "&" : "?"}w=${width}&auto=format&q=82`;
+const imageSize = (src: string, _width: number) => src;
 const phoneLayout = "(max-width: 767px), (max-width: 900px) and (pointer: coarse)";
 
 function HomeLoader({ onReveal }: { onReveal: () => void }) {
@@ -182,9 +182,9 @@ function TradingCard({
 function Hero({ onOpen, introduce }: { onOpen: (moment: Moment) => void; introduce: boolean }) {
   return (
     <div className="jh-hero" data-home-tone="tone-light" data-introduce={introduce}>
-      <h1 className="jh-sr-only">Justin Jefferson</h1>
+      <h1 className="jh-sr-only">Marcus Vale</h1>
       <div className="jh-hero-pattern" aria-hidden="true">
-        {["justin", "jefferson"].map((name) => (
+        {["marcus", "vale"].map((name) => (
           <div className={`jh-hero-track jh-hero-track-${name}`} key={name}>
             {Array.from({ length: 4 }, (_, i) => (
               <span style={{ "--word-mask": `url(/home/${name}.svg)` } as Style} key={i} />
@@ -295,7 +295,7 @@ function Timeline({ introduce }: { introduce: boolean }) {
   }, []);
 
   return (
-    <section className="jh-timeline" ref={timeline} aria-label="Justin Jefferson highlights">
+    <section className="jh-timeline" ref={timeline} aria-label="Marcus Vale highlights">
       <div className="jh-timeline-stage" ref={stage} data-theme="tone-light" data-cards="false">
         <Hero onOpen={setOpened} introduce={introduce} />
         <div className="jh-moments" data-home-tone="tone-dark">
@@ -372,7 +372,7 @@ function Foundation() {
                 if (event.pointerType === "mouse") setSelected(index);
               }}
               onFocus={() => setSelected(index)}
-              aria-label={`${photo.alt}. Learn more about the JJets Foundation`}
+              aria-label={`${photo.alt}. Learn more about the Vale Foundation`}
             >
               <img src={imageSize(photo.src, 1000)} alt={photo.alt} loading="lazy" draggable={false} />
             </Link>
@@ -393,13 +393,13 @@ function PartnerVisual({ index }: { index: number }) {
   if (index === 1) {
     return (
       <>
-        <img className="jh-gatorade-back" src="/home/gatorade-front.webp" alt="" draggable={false} />
-        <img className="jh-gatorade-front" src="/home/gatorade-back.webp" alt={partner.heroImageAlt} draggable={false} />
+        <img className="jh-tidewell-back" src="/home/tidewell-front.webp" alt="" draggable={false} />
+        <img className="jh-tidewell-front" src="/home/tidewell-back.webp" alt={partner.heroImageAlt} draggable={false} />
       </>
     );
   }
 
-  const local = ["/home/under-armour.webp", null, "/home/pepsi.webp", null, "/home/oakley.webp", null][index];
+  const local = ["/home/northform.webp", null, "/home/zestly.webp", null, "/home/optara.webp", null][index];
   return <img src={local || imageSize(partner.heroImageUrl, 1300)} alt={partner.heroImageAlt} decoding="async" draggable={false} />;
 }
 

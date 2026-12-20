@@ -47,7 +47,7 @@ export function installOnField(root: HTMLElement, signal: AbortSignal) {
   };
   scrubber.addEventListener('click', (event) => scrub(event.clientX, true), { signal });
   scrubber.tabIndex = 0;
-  scrubber.setAttribute('aria-label', 'NFL career timeline, 2020 to 2027');
+  scrubber.setAttribute('aria-label', 'SFC career timeline, 2020 to 2027');
   let scrubYear = seasons.length - 1;
   scrubber.addEventListener('keydown', (event) => {
     if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
@@ -62,7 +62,7 @@ export function installOnField(root: HTMLElement, signal: AbortSignal) {
   }, { signal });
 
   if (heroVideo && phone()) {
-    heroVideo.src = 'https://vz-e818877b-c14.b-cdn.net/53c115c5-0420-4482-98fa-51853261634f/play_480p.mp4';
+    heroVideo.src = '/media/loop-a.mp4';
   }
   if (total) countOnce(total, 8815, signal);
 

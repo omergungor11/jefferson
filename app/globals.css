@@ -1,35 +1,9 @@
-@import url('https://use.typekit.net/asi3hwd.css');
-
-@font-face {
-  font-family: fontBody;
-  src: url('https://jjettas.com/_next/static/media/34310d7f0559b2f8-s.p.woff2') format('woff2');
-  font-display: swap;
-  font-weight: 400;
-}
-@font-face {
-  font-family: fontBody;
-  src: url('https://jjettas.com/_next/static/media/45f4bf9bd5d902fa-s.p.woff2') format('woff2');
-  font-display: swap;
-  font-weight: 800;
-}
-@font-face {
-  font-family: fontMono;
-  src: url('https://jjettas.com/_next/static/media/0ad3faa61cd26fd6-s.p.woff2') format('woff2');
-  font-display: swap;
-  font-weight: 500;
-}
-@font-face {
-  font-family: fontNuMono;
-  src: url('https://jjettas.com/_next/static/media/c39007f2e37cc928-s.p.otf') format('opentype');
-  font-display: swap;
-  font-weight: 400;
-}
 
 :root {
-  --font-body: fontBody, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  --font-display: beachwood-variable, 'Helvetica Neue', Arial, sans-serif;
-  --font-mono: fontMono, ui-monospace, Menlo, monospace;
-  --font-numono: fontNuMono, var(--font-mono);
+  --font-body: -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-display: 'Helvetica Neue', 'Arial Narrow', Arial, sans-serif;
+  --font-mono: ui-monospace, Menlo, monospace;
+  --font-numono: var(--font-mono);
   --color-ink: #0b0a0f;
   --color-ink-deep: #171220;
   --color-bone: #f4efe6;

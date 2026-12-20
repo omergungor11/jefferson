@@ -10,15 +10,15 @@ export default function Privacy() {
   return (
     <LegalPage
       title="Privacy Policy"
-      intro="This policy describes what information is collected when you visit this website and how it is used."
+      intro="This is a concept study. No personal data is collected, stored, or shared."
       sections={[
-        ['Information we collect', <>When you reach out through the {inquiries} page, the links open your own email app, and your message arrives by email with your name and address.</>],
-        ['How we use it', 'Inquiry emails are handled by the listed recipients. They can use your message and address to review and respond to your request.'],
-        ['Third-party services', 'Images, fonts, and video load from their respective providers. Some journal entries embed a YouTube player, and YouTube may set its own cookies when you play one. Links out to social platforms are governed by those platforms’ terms.'],
-        ['Cookies & analytics', 'This concept site does not include advertising cookies or a site analytics integration.'],
+        ['Information we collect', <>Nothing is collected. The {inquiries} page only offers placeholder mailto links on a reserved example domain, and no messages are received.</>],
+        ['How we use it', 'There is no data to use. No accounts, forms, or databases exist on this site.'],
+        ['Third-party services', 'All images, video, and audio are served from this site. The site makes no requests to third-party services.'],
+        ['Cookies & analytics', 'This site does not include advertising cookies or analytics.'],
         ['Children', 'The site does not ask visitors to submit personal information.'],
-        ['Your choices', <>For information sent by email, contact the recipients through the addresses on the {inquiries} page.</>],
-        ['Changes', 'The date above reflects the reference design.'],
+        ['Your choices', <>There is nothing to opt out of, because nothing is collected.</>],
+        ['Changes', 'This page may change as the concept evolves.'],
       ]}
     />
   );

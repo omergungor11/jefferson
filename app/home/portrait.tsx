@@ -192,10 +192,10 @@ export default function Portrait({ introduce, video, mobileVideo }: { introduce:
       <img src="/home/hero.webp" alt="" fetchPriority="high" draggable={false} />
       <canvas ref={canvas} width={1200} height={864} aria-hidden="true" />
       <div className="jh-lenses" data-ready={videoReady} aria-hidden="true">
-        <video ref={media} muted loop playsInline preload="auto" onPlaying={() => setVideoReady(true)} onError={() => setVideoReady(false)}>
+        {video && <video ref={media} muted loop playsInline preload="auto" onPlaying={() => setVideoReady(true)} onError={() => setVideoReady(false)}>
           <source media="(max-width: 900px)" src={mobileVideo} type="video/mp4" />
           <source src={video} type="video/mp4" />
-        </video>
+        </video>}
       </div>
       {videoReady && (
         <button className="jh-lens-button" type="button" aria-label={zoomed ? "Zoom out of the glasses video" : "Zoom into the glasses video"}

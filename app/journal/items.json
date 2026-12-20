@@ -1,23 +1,21 @@
 [
   {
-    "id": "boardroom-taylor-rooks",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/f614f8470af71ed224190bd32e5fef41e59e848a-1536x1024.png",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/f614f8470af71ed224190bd32e5fef41e59e848a-1536x1024.png",
+    "id": "film-roundtable",
+    "src": "/ph/p1.svg",
+    "poster": "/ph/p1.svg",
     "x": 0,
     "y": 0,
     "width": 501,
     "height": 334,
-    "label": "Justin Jefferson on Why He’s the NFL’s Best WR Despite the Vikings’ QB Struggles",
-    "brand": "Boardroom",
+    "label": "Marcus Vale on Why He’s the Circuit’s Best WR Despite the Quarterback Carousel",
+    "brand": "Roundtable",
     "category": "Feature",
-    "body": "A conversation with Taylor Rooks for Boardroom’s September cover story. Justin reflects on the confidence behind his game, his memorable Buffalo catch, and competing with Ja’Marr Chase. He also explores Odell Beckham Jr.’s influence and how personal style has become part of his identity.",
-    "link": "https://www.youtube.com/watch?v=-UNGHRtkJI0",
+    "body": "A conversation for Roundtable’s September cover story. Marcus reflects on the confidence behind his game, a memorable sideline catch, and how personal style has become part of his identity.",
     "contentKind": "video",
-    "videoId": "-UNGHRtkJI0",
     "details": [
       {
         "label": "Channel",
-        "value": "Boardroom"
+        "value": "Roundtable"
       },
       {
         "label": "Category",
@@ -25,30 +23,29 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -5.1,
-    "sheen": false
+    "sheen": false,
+    "video": "/media/loop-a.mp4"
   },
   {
-    "id": "80mzBKvFoCU",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/198c9c9a6195e2fbccdc1c251fc2309789ffc530-1066x1600.png",
-    "poster": "https://i.ytimg.com/vi/80mzBKvFoCU/maxresdefault.jpg",
+    "id": "film-honors",
+    "src": "/ph/p5.svg",
+    "poster": "/ph/p5.svg",
     "x": 780,
     "y": 73,
     "width": 413,
     "height": 620,
-    "label": "Justin Jefferson Wins Offensive Player of the Year Award | 2023 NFL Honors",
-    "brand": "NFL",
+    "label": "Marcus Vale Wins Offensive Player of the Year | 2023 SFC Honors",
+    "brand": "SFC",
     "category": "Big Moment",
-    "link": "https://www.youtube.com/watch?v=80mzBKvFoCU",
     "contentKind": "video",
-    "videoId": "80mzBKvFoCU",
     "details": [
       {
         "label": "Channel",
-        "value": "NFL"
+        "value": "SFC"
       },
       {
         "label": "Category",
@@ -56,30 +53,29 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -4.3,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-b.mp4"
   },
   {
-    "id": "FikMj22nPoA",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/c9a9483e6afb286d7193f43300d2b6a3fc21c11f-1600x750.png",
-    "poster": "https://i.ytimg.com/vi/FikMj22nPoA/maxresdefault.jpg",
+    "id": "film-arena-day",
+    "src": "/ph/p1.svg",
+    "poster": "/ph/p1.svg",
     "x": 1562,
     "y": -8,
     "width": 465,
     "height": 218,
-    "label": "I Got My Mind Blown At WWE SummerSlam",
-    "brand": "Justin Jefferson",
+    "label": "A Day Out With Marcus Vale at the Wrestling Arena",
+    "brand": "Marcus Vale",
     "category": "Collaboration",
-    "link": "https://www.youtube.com/watch?v=FikMj22nPoA",
     "contentKind": "video",
-    "videoId": "FikMj22nPoA",
     "details": [
       {
         "label": "Channel",
-        "value": "Justin Jefferson"
+        "value": "Marcus Vale"
       },
       {
         "label": "Category",
@@ -87,31 +83,31 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": 5.8,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-c.mp4"
   },
   {
-    "id": "bayou-king",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/4092dbf2a158b514899e662f35122cb77fc66bce-1920x1621.webp",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/a51753800f818030e05d97e033822b92af234546-1080x1440.jpg",
+    "id": "feature-river-king",
+    "src": "/ph/p4.svg",
+    "poster": "/ph/p4.svg",
     "x": -1551,
     "y": -801,
     "width": 449,
     "height": 379,
-    "label": "Bayou King",
-    "brand": "Under Armour",
+    "label": "River King",
+    "brand": "Northform",
     "category": "Feature",
-    "body": "Andscape traces the cleats, the camp, and the style back to St. Rose.",
+    "body": "A feature traces the cleats, the camp, and the style back to his hometown.",
     "cta": "Read the feature",
-    "link": "https://andscape.com/features/justin-jefferson-under-armour-cleats-camp-bayou-king-fashion/",
     "contentKind": "link",
     "details": [
       {
         "label": "Channel",
-        "value": "Under Armour"
+        "value": "Northform"
       },
       {
         "label": "Category",
@@ -119,63 +115,61 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -5.6,
     "sheen": false
   },
   {
-    "id": "diamond-jet",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/27083a349f744c7c4024e299e7c17fcd5ad40b0a-1838x2304.png",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/27083a349f744c7c4024e299e7c17fcd5ad40b0a-1838x2304.png",
+    "id": "style-diamond-wolf",
+    "src": "/ph/p3.svg",
+    "poster": "/ph/p3.svg",
     "x": -764,
     "y": -872,
     "width": 429,
     "height": 537,
-    "label": "The Diamond Jet",
-    "brand": "Lakeside Diamond",
+    "label": "The Diamond Wolf",
+    "brand": "Harborlight Jewelers",
     "category": "Style",
-    "body": "The jet pendant from Justin's game day kit, iced end to end by Lakeside Diamond, with a mosaic set cuban and jet cut earrings to match.",
+    "body": "The wolf pendant from Marcus’s game day kit, iced end to end by Harborlight Jewelers, with a mosaic set cuban and wolf cut earrings to match.",
     "cta": "Learn More",
-    "link": "https://www.instagram.com/p/DSGB52-kTPW/",
     "contentKind": "link",
     "details": [
       {
         "label": "Jeweler",
-        "value": "Lakeside Diamond"
+        "value": "Harborlight Jewelers"
       },
       {
         "label": "Piece",
-        "value": "Custom jet pendant"
+        "value": "Custom wolf pendant"
       },
       {
         "label": "The kit",
-        "value": "Cuban link and jet cut earrings"
+        "value": "Cuban link and wolf cut earrings"
       }
     ],
     "rotation": -4.5,
     "sheen": true
   },
   {
-    "id": "jettas-mix",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/a0a2c619cf42d4ec0f3c6ff25773ede7c94a21a3-453x667.png",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/a0a2c619cf42d4ec0f3c6ff25773ede7c94a21a3-453x667.png",
+    "id": "collab-vale-mix",
+    "src": "/ph/p7.svg",
+    "poster": "/ph/p7.svg",
     "x": -50,
     "y": -808,
     "width": 337,
     "height": 496,
-    "label": "Jettas Mix",
-    "brand": "General Mills",
+    "label": "Vale Mix",
+    "brand": "Oatfield Foods",
     "category": "Collaboration",
-    "body": "His own General Mills box: Cinnamon Toast Crunch and Cheerios in strawberry lemon, shades on the front.",
+    "body": "His own Oatfield box: Honey Crunch Squares and Oat Rings in strawberry lemon, shades on the front.",
     "cta": "Learn More",
-    "link": "https://www.generalmills.com/news/press-releases/general-mills-cereal-training-camp-returns-for-year-two",
     "contentKind": "link",
     "details": [
       {
         "label": "Partner",
-        "value": "General Mills"
+        "value": "Oatfield Foods"
       },
       {
         "label": "Piece",
@@ -190,17 +184,17 @@
     "sheen": false
   },
   {
-    "id": "madden-99-club",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/e43151e06b79948bc9bb66d1490384a2bc7a99f7-922x1152.png",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/e43151e06b79948bc9bb66d1490384a2bc7a99f7-922x1152.png",
+    "id": "game-99-club",
+    "src": "/ph/p2.svg",
+    "poster": "/ph/p2.svg",
     "x": 692,
     "y": -887,
     "width": 487,
     "height": 609,
-    "label": "Madden 99 Club",
-    "brand": "EA Sports",
+    "label": "Gridline Pro 99 Club",
+    "brand": "Gridline Sports",
     "category": "Digital",
-    "body": "Three straight years rated 99 overall in Madden 24, 25 and 26. The 99 Club is video game royalty, and Justin hasn't given the seat back.",
+    "body": "Three straight years rated 99 overall in Gridline Pro 24, 25 and 26. The 99 Club is video game royalty, and Marcus hasn’t given the seat back.",
     "contentKind": "shop",
     "details": [
       {
@@ -209,11 +203,11 @@
       },
       {
         "label": "Editions",
-        "value": "Madden 24 · 25 · 26"
+        "value": "Gridline Pro 24 · 25 · 26"
       },
       {
         "label": "Publisher",
-        "value": "EA Sports"
+        "value": "Gridline Sports"
       }
     ],
     "rotation": 2.5,
@@ -221,16 +215,16 @@
   },
   {
     "id": "cleat-signature",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/63d4723d2cc5451d2cd51122774eb38d34c1d2a6-1920x1621.webp",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/63d4723d2cc5451d2cd51122774eb38d34c1d2a6-1920x1621.webp",
+    "src": "/ph/p3.svg",
+    "poster": "/ph/p3.svg",
     "x": 1491,
     "y": -807,
     "width": 415,
     "height": 351,
-    "label": "UA x Jefferson PE: Chrome 18",
-    "brand": "Under Armour",
+    "label": "Northform x Vale PE: Chrome 27",
+    "brand": "Northform",
     "category": "Footwear",
-    "body": "These cleats were made to stand out. Inspired by one of his favorite brands, Chrome 18 is a package of custom metal studs, quilted red leather, metal aglets, a flawless red chrome plate and one of the biggest metal lace locks ever made.",
+    "body": "These cleats were made to stand out. Chrome 27 is a package of custom metal studs, quilted red leather, metal aglets, a flawless red chrome plate and one of the biggest metal lace locks ever made.",
     "contentKind": "shop",
     "details": [
       {
@@ -250,21 +244,21 @@
     "sheen": true
   },
   {
-    "id": "card-prizm-debut",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/030f298debdfb81fd1da8c82a253b6b291a4718c-933x1400.webp",
+    "id": "card-debut",
+    "src": "/ph/p2.svg",
     "x": -1667,
     "y": -1768,
     "width": 368,
     "height": 553,
-    "label": "2025 Paris Fashion Week",
-    "brand": "Amiri",
+    "label": "2025 Fashion Week",
+    "brand": "Maison Noire",
     "category": "Fashion",
-    "body": "Justin is rocking an all-white Amiri ensemble while attending the Amiri Menswear Spring/Summer 2025 show during Paris Fashion Week.",
+    "body": "Marcus in an all-white Maison Noire ensemble at the menswear Spring/Summer 2025 show.",
     "contentKind": "shop",
     "details": [
       {
         "label": "Designer",
-        "value": "Amiri"
+        "value": "Maison Noire"
       },
       {
         "label": "Show",
@@ -276,28 +270,29 @@
       }
     ],
     "rotation": 6.6,
-    "sheen": true
+    "sheen": true,
+    "poster": "/ph/p2.svg"
   },
   {
     "id": "photo-camp",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/6c46f81bbe870385c1c58edc4508c1fbd4cd120b-1400x934.webp",
+    "src": "/ph/p1.svg",
     "x": -911,
     "y": -1699,
     "width": 467,
     "height": 312,
-    "label": "Under Armour Flight School",
-    "brand": "Under Armour",
+    "label": "Northform Lift Off",
+    "brand": "Northform",
     "category": "Off-Field",
-    "body": "Under Armour and Justin Jefferson recently hosted the inaugural Flight School, powered by UA NEXT. Held at IMG Academy in Bradenton, FL, this two-day camp set out to help grassroots football players navigate their journey from high school to collegiate football.",
+    "body": "Northform and Marcus hosted the inaugural Lift Off camp, a two-day event set out to help grassroots football players navigate their journey from high school to college football.",
     "contentKind": "shop",
     "details": [
       {
         "label": "Powered by",
-        "value": "UA NEXT"
+        "value": "Northform Rise"
       },
       {
         "label": "Venue",
-        "value": "IMG Academy, Bradenton FL"
+        "value": "Training academy"
       },
       {
         "label": "Format",
@@ -305,24 +300,25 @@
       }
     ],
     "rotation": 5.1,
-    "sheen": true
+    "sheen": true,
+    "poster": "/ph/p1.svg"
   },
   {
     "id": "photo-editorial",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/d3e033e240d85dddfbced35e0dab1491bad7be84-1200x1500.webp",
+    "src": "/ph/p4.svg",
     "x": -148,
     "y": -1762,
     "width": 350,
     "height": 437,
-    "label": "Oakley Editorial",
-    "brand": "Oakley",
+    "label": "Optara Editorial",
+    "brand": "Optara",
     "category": "Campaign",
-    "body": "Black and white, chain up, shades on. A studio frame from an Oakley shoot.",
+    "body": "Black and white, chain up, shades on. A studio frame from an Optara shoot.",
     "contentKind": "shop",
     "details": [
       {
         "label": "Partner",
-        "value": "Oakley"
+        "value": "Optara"
       },
       {
         "label": "Format",
@@ -334,22 +330,22 @@
       }
     ],
     "rotation": 4.9,
-    "sheen": true
+    "sheen": true,
+    "poster": "/ph/p4.svg"
   },
   {
-    "id": "card-prizm-mvp",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/837a5d67cc99599b23c1616128482c755f9a4d97-741x984.jpg",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/837a5d67cc99599b23c1616128482c755f9a4d97-741x984.jpg",
+    "id": "card-mvp",
+    "src": "/ph/p6.svg",
+    "poster": "/ph/p6.svg",
     "x": 590,
     "y": -1690,
     "width": 428,
     "height": 569,
     "label": "The MVP Card",
-    "brand": "Collectible",
+    "brand": "Cardhouse",
     "category": "Cards",
-    "body": "Instagram post via @jjettas2 on December 22, 2025.",
-    "cta": "View on Instagram",
-    "link": "https://www.instagram.com/p/DSlnnvSEbx6/",
+    "body": "Peers ranked MV a top-five player after a record-setting season. The card that made it official.",
+    "cta": "Learn More",
     "contentKind": "link",
     "details": [
       {
@@ -369,21 +365,21 @@
     "sheen": true
   },
   {
-    "id": "oakley-sphaera",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/4f66b9dd648b213e9f9eb287c1e91a336547df7b-1774x887.png",
+    "id": "eyewear-stunt",
+    "src": "/ph/p2.svg",
     "x": 1438,
     "y": -1761,
     "width": 597,
     "height": 298,
-    "label": "Oakley Stunt Collection",
-    "brand": "Oakley",
+    "label": "Optara Sky Collection",
+    "brand": "Optara",
     "category": "Eyewear",
-    "body": "Jefferson in two performance driven styles, the Stunt Wing and Stunt Glider, designed for secure fit and comfort under pressure.",
+    "body": "Vale in two performance driven styles, the Skywing and Skyglide, designed for secure fit and comfort under pressure.",
     "contentKind": "shop",
     "details": [
       {
         "label": "Styles",
-        "value": "Stunt Wing · Stunt Glider"
+        "value": "Skywing · Skyglide"
       },
       {
         "label": "Category",
@@ -391,28 +387,29 @@
       }
     ],
     "rotation": 2.8,
-    "sheen": true
+    "sheen": true,
+    "poster": "/ph/p2.svg"
   },
   {
-    "id": "photo-pfw",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/336c1db0efb5c8958c31508d27dbede8464744cb-1201x1500.webp",
+    "id": "photo-optara-shoot",
+    "src": "/ph/p6.svg",
     "x": -1647,
     "y": -2556,
     "width": 345,
     "height": 431,
-    "label": "Oakley Shoot",
-    "brand": "Oakley",
+    "label": "Optara Shoot",
+    "brand": "Optara",
     "category": "Campaign",
-    "body": "On set with Oakley, shooting the signature eyewear series that carries Justin's name.",
+    "body": "On set with Optara, shooting the signature eyewear series that carries Marcus’s name.",
     "contentKind": "shop",
     "details": [
       {
         "label": "Partner",
-        "value": "Oakley"
+        "value": "Optara"
       },
       {
         "label": "Line",
-        "value": "JJ Signature Series"
+        "value": "MV Signature Series"
       },
       {
         "label": "Format",
@@ -420,20 +417,21 @@
       }
     ],
     "rotation": -6.4,
-    "sheen": true
+    "sheen": true,
+    "poster": "/ph/p6.svg"
   },
   {
-    "id": "cleat-lv",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/af690f9b04acde79a97ec0d306e804a1058e67e6-1920x1621.webp",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/af690f9b04acde79a97ec0d306e804a1058e67e6-1920x1621.webp",
+    "id": "cleat-gold",
+    "src": "/ph/p8.svg",
+    "poster": "/ph/p8.svg",
     "x": -880,
     "y": -2631,
     "width": 477,
     "height": 402,
     "label": "Monogram PE",
-    "brand": "Under Armour",
+    "brand": "Northform",
     "category": "Footwear",
-    "body": "These Gold Louis Vuitton-inspired Under Armour cleats celebrate his 99 overall rating in Madden 26.",
+    "body": "These gold monogram-inspired Northform cleats celebrate his 99 overall rating in Gridline Pro 26.",
     "contentKind": "shop",
     "details": [
       {
@@ -453,21 +451,21 @@
     "sheen": true
   },
   {
-    "id": "photo-gq",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/a7106dbd9a605ac4276242c2fbe4cc2d282e583f-1600x1066.webp",
+    "id": "photo-cover",
+    "src": "/ph/p6.svg",
     "x": -114,
     "y": -2562,
     "width": 395,
     "height": 263,
-    "label": "ESPN Cover Story",
-    "brand": "ESPN",
+    "label": "Arena Net Cover Story",
+    "brand": "Arena Net",
     "category": "Feature",
-    "body": "Featured as ESPN’s Cover Story back in 2022, Justin talks about his career journey, his family’s continued impact, and his unbelievable Week 10 catch.",
+    "body": "Featured as Arena Net’s Cover Story back in 2022, Marcus talks about his career journey, his family’s continued impact, and an unbelievable Week 10 catch.",
     "contentKind": "shop",
     "details": [
       {
         "label": "Outlet",
-        "value": "ESPN"
+        "value": "Arena Net"
       },
       {
         "label": "Year",
@@ -479,48 +477,50 @@
       }
     ],
     "rotation": -3,
-    "sheen": true
+    "sheen": true,
+    "poster": "/ph/p6.svg"
   },
   {
     "id": "photo-tunnel",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/0a3f093e70707f141d7a209120b252bc2a32f0d1-1121x1400.webp",
+    "src": "/ph/p2.svg",
     "x": 579,
     "y": -2637,
     "width": 324,
     "height": 405,
     "label": "Tunnel Walk",
-    "brand": "Hermès",
+    "brand": "Atelier Sol",
     "category": "Fashion",
-    "body": "Justin & former college teammate and fellow NFL pro Joe Burrow dressed to impress at the Hermès Spring/Summer 2025 Men’s Show during Paris Fashion Week.",
+    "body": "Marcus and a former college teammate dressed to impress at the Atelier Sol Spring/Summer 2025 Men’s Show during Fashion Week.",
     "contentKind": "shop",
     "details": [
       {
         "label": "Event",
-        "value": "Hermès SS25 Men’s Show"
+        "value": "Atelier Sol SS25 Men’s Show"
       },
       {
         "label": "Location",
-        "value": "Paris Fashion Week"
+        "value": "Fashion Week"
       },
       {
         "label": "With",
-        "value": "Joe Burrow"
+        "value": "A college teammate"
       }
     ],
     "rotation": 6.5,
-    "sheen": true
+    "sheen": true,
+    "poster": "/ph/p2.svg"
   },
   {
     "id": "card-rookie",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/3f87e2e9f8ece228d78796a9d6cf13cd7bcd07b8-1036x1519.webp",
+    "src": "/ph/p3.svg",
     "x": 1236,
     "y": -2564,
     "width": 279,
     "height": 410,
-    "label": "LSU Peach Bowl",
-    "brand": "Collectible",
+    "label": "Bayfield Bowl",
+    "brand": "Cardhouse",
     "category": "Cards",
-    "body": "A nod to the night at LSU when Justin torched Oklahoma for four first half touchdowns on the way to the national title. The collection's origin story in cardboard.",
+    "body": "A nod to the night at Bayfield State when Marcus torched the opposition for three first half touchdowns on the way to the title. The collection’s origin story in cardboard.",
     "contentKind": "shop",
     "details": [
       {
@@ -529,7 +529,7 @@
       },
       {
         "label": "Moment",
-        "value": "The Peach Bowl"
+        "value": "The Bayfield Bowl"
       },
       {
         "label": "Format",
@@ -537,20 +537,21 @@
       }
     ],
     "rotation": -4.8,
-    "sheen": true
+    "sheen": true,
+    "poster": "/ph/p3.svg"
   },
   {
-    "id": "ua-afterburner",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/15c0565bf0dd89ad739a24650f46634b0b6e4e59-1400x645.webp",
-    "poster": "https://cdn.sanity.io/images/zil8k06j/production/15c0565bf0dd89ad739a24650f46634b0b6e4e59-1400x645.webp",
+    "id": "cleat-bag",
+    "src": "/ph/p7.svg",
+    "poster": "/ph/p7.svg",
     "x": -971,
     "y": 2629,
     "width": 449,
     "height": 207,
-    "label": "UA Blur Pro PE: The Bag",
-    "brand": "Under Armour",
+    "label": "Northform Blur Pro PE: The Bag",
+    "brand": "Northform",
     "category": "Footwear",
-    "body": "Record-breaking stats. Unstoppable shine. Justin Jefferson does it all, and so do his cleats: luxury mixed with the insane speed you didn't expect. Released and sold out in 2025.",
+    "body": "Record-breaking stats. Unstoppable shine. Marcus does it all, and so do his cleats: luxury mixed with the insane speed you didn’t expect. Released and sold out in 2025.",
     "contentKind": "shop",
     "details": [
       {
@@ -570,24 +571,22 @@
     "sheen": true
   },
   {
-    "id": "yt-1S6JtcxFvUM",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/d78fcafc666e76848e03a29d8c244324fd06f77f-1036x1519.jpg",
-    "poster": "https://i.ytimg.com/vi/1S6JtcxFvUM/maxresdefault.jpg",
+    "id": "film-catch",
+    "src": "/ph/p3.svg",
+    "poster": "/ph/p3.svg",
     "x": -237,
     "y": 2725,
     "width": 338,
     "height": 496,
-    "label": "Justin Jefferson Catch of the Year",
-    "brand": "NFL",
+    "label": "Marcus Vale Catch of the Year",
+    "brand": "SFC",
     "category": "Big Moment",
-    "body": "One hand, fourth down, overtime on the line. NFL Films on the catch of the year.",
-    "link": "https://youtu.be/1S6JtcxFvUM",
+    "body": "One hand, fourth down, overtime on the line. A highlight reel on the catch of the year.",
     "contentKind": "video",
-    "videoId": "1S6JtcxFvUM",
     "details": [
       {
         "label": "Channel",
-        "value": "NFL"
+        "value": "SFC"
       },
       {
         "label": "Category",
@@ -595,31 +594,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": 5.9,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-b.mp4"
   },
   {
-    "id": "yt-2z3KvJEbmjE",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/c1b4d2e3b402b858091a66a3e479db5862370f6e-1402x1122.png",
-    "poster": "https://i.ytimg.com/vi/2z3KvJEbmjE/maxresdefault.jpg",
+    "id": "post-top-100",
+    "src": "/ph/p3.svg",
+    "poster": "/ph/p3.svg",
     "x": 522,
     "y": 2637,
     "width": 492,
     "height": 394,
-    "label": "Justin Jefferson (WR, Vikings) | Top 100 Players of 2025",
-    "brand": "NFL",
+    "label": "Marcus Vale (WR, Tidewolves) | Top 100 Players of 2025",
+    "brand": "SFC",
     "category": "News",
-    "body": "Voted the league's No. 9 player by his peers heading into the 2025 season.",
-    "link": "https://youtu.be/2z3KvJEbmjE",
+    "body": "Voted the circuit’s No. 9 player by his peers heading into the 2025 season.",
     "contentKind": "post",
-    "videoId": "2z3KvJEbmjE",
     "details": [
       {
         "label": "Channel",
-        "value": "NFL"
+        "value": "SFC"
       },
       {
         "label": "Category",
@@ -634,24 +632,22 @@
     "sheen": true
   },
   {
-    "id": "yt-30wzUUR8VCU",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/f691a5a6e1dee2abd1784c59dbdcb8c6312730e0-1254x1254.png",
-    "poster": "https://i.ytimg.com/vi/30wzUUR8VCU/maxresdefault.jpg",
+    "id": "film-fan-meet",
+    "src": "/ph/p6.svg",
+    "poster": "/ph/p6.svg",
     "x": 1338,
     "y": 2707,
     "width": 485,
     "height": 485,
-    "label": "When you meet Justin Jefferson and all you want to do is griddy",
-    "brand": "Minnesota Vikings",
+    "label": "When a young fan meets Marcus Vale and there is only one way to celebrate",
+    "brand": "Harbor City Tidewolves",
     "category": "News",
-    "body": "A young fan meets JJ, and there's only one way to celebrate.",
-    "link": "https://youtu.be/30wzUUR8VCU",
+    "body": "A young fan meets MV, and there’s only one way to celebrate.",
     "contentKind": "video",
-    "videoId": "30wzUUR8VCU",
     "details": [
       {
         "label": "Channel",
-        "value": "Minnesota Vikings"
+        "value": "Harbor City Tidewolves"
       },
       {
         "label": "Category",
@@ -659,31 +655,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": 5.5,
-    "sheen": false
+    "sheen": false,
+    "video": "/media/loop-a.mp4"
   },
   {
-    "id": "yt-4NDvOnGdlMI",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/d8d48c2a6734207c8596abd4d93f365d10577be4-900x900.webp",
-    "poster": "https://i.ytimg.com/vi/4NDvOnGdlMI/maxresdefault.jpg",
+    "id": "film-ice-tubs",
+    "src": "/ph/p5.svg",
+    "poster": "/ph/p5.svg",
     "x": -1742,
     "y": 1764,
     "width": 488,
     "height": 488,
-    "label": "Justin Jefferson Takes It To The Next Level With Kevin Hart | Cold As Balls",
-    "brand": "LOL! Network",
+    "label": "Marcus Vale Takes It To The Next Level | Ice Tub Challenge",
+    "brand": "Laugh Lab",
     "category": "Collaboration",
-    "body": "Ice tubs and jokes with Kevin Hart on Cold As Balls.",
-    "link": "https://youtu.be/4NDvOnGdlMI",
+    "body": "Ice tubs and jokes on a comedy-network show.",
     "contentKind": "video",
-    "videoId": "4NDvOnGdlMI",
     "details": [
       {
         "label": "Channel",
-        "value": "LOL! Network"
+        "value": "Laugh Lab"
       },
       {
         "label": "Category",
@@ -691,31 +686,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -2.6,
-    "sheen": false
+    "sheen": false,
+    "video": "/media/loop-b.mp4"
   },
   {
-    "id": "yt-ALUoX0s7xAg",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/ae09b54a99be735dde270cc2fc181425bb25486e-971x794.webp",
-    "poster": "https://i.ytimg.com/vi/ALUoX0s7xAg/maxresdefault.jpg",
+    "id": "film-cereal-spot",
+    "src": "/ph/p6.svg",
+    "poster": "/ph/p6.svg",
     "x": -938,
     "y": 1840,
     "width": 473,
     "height": 386,
-    "label": "Justin Jefferson & Ja'Marr Chase Lucky Charms Commercial (2025)",
-    "brand": "General Mills",
+    "label": "Marcus Vale & a College Teammate Lucky Stars Commercial (2025)",
+    "brand": "Oatfield Foods",
     "category": "Collaboration",
-    "body": "LSU teammates reunited: JJ and Ja'Marr Chase for Lucky Charms.",
-    "link": "https://youtu.be/ALUoX0s7xAg",
+    "body": "Former college teammates reunited for Lucky Stars.",
     "contentKind": "video",
-    "videoId": "ALUoX0s7xAg",
     "details": [
       {
         "label": "Channel",
-        "value": "General Mills"
+        "value": "Oatfield Foods"
       },
       {
         "label": "Category",
@@ -723,31 +717,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -3.3,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-c.mp4"
   },
   {
-    "id": "yt-MzaRekgSbFE",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/7fa2762250e840da5a8d05ce68b5f4bc209294dc-1491x1600.png",
-    "poster": "https://i.ytimg.com/vi/MzaRekgSbFE/maxresdefault.jpg",
+    "id": "film-highlights",
+    "src": "/ph/p7.svg",
+    "poster": "/ph/p7.svg",
     "x": -123,
     "y": 1758,
     "width": 453,
     "height": 486,
-    "label": "30 Minutes of Justin Jefferson Highlights",
-    "brand": "NFL",
+    "label": "30 Minutes of Marcus Vale Highlights",
+    "brand": "SFC",
     "category": "Big Moment",
-    "body": "Thirty minutes of route running, one-handers, and griddys.",
-    "link": "https://youtu.be/MzaRekgSbFE",
+    "body": "Thirty minutes of route running, one-handers, and slides.",
     "contentKind": "video",
-    "videoId": "MzaRekgSbFE",
     "details": [
       {
         "label": "Channel",
-        "value": "NFL"
+        "value": "SFC"
       },
       {
         "label": "Category",
@@ -755,31 +748,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": 3,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-a.mp4"
   },
   {
-    "id": "yt-NXVio8QF9ts",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/aafdff0303991d8b5d8ec00d7ae31b43eb71b596-1536x1024.png",
-    "poster": "https://i.ytimg.com/vi/NXVio8QF9ts/maxresdefault.jpg",
+    "id": "film-camp-news",
+    "src": "/ph/p8.svg",
+    "poster": "/ph/p8.svg",
     "x": 641,
     "y": 1828,
     "width": 428,
     "height": 285,
-    "label": "Vikings' Justin Jefferson hosts youth football camp at Destrehan High School",
-    "brand": "WWLTV",
+    "label": "Tidewolves’ Marcus Vale hosts youth football camp",
+    "brand": "Channel 8 News",
     "category": "Collaboration",
-    "body": "Back home in Louisiana, JJ runs his youth camp at Destrehan High School.",
-    "link": "https://youtu.be/NXVio8QF9ts",
+    "body": "Back home, MV runs his youth camp at the local high school.",
     "contentKind": "video",
-    "videoId": "NXVio8QF9ts",
     "details": [
       {
         "label": "Channel",
-        "value": "WWLTV"
+        "value": "Channel 8 News"
       },
       {
         "label": "Category",
@@ -787,31 +779,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -4.8,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-b.mp4"
   },
   {
-    "id": "yt-S3HB7R9_t5I",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/067e662c7e02d1bac742f64fb0dcb67790851dc9-900x674.webp",
-    "poster": "https://i.ytimg.com/vi/S3HB7R9_t5I/maxresdefault.jpg",
+    "id": "film-prospect-camp",
+    "src": "/ph/p7.svg",
+    "poster": "/ph/p7.svg",
     "x": 1440,
     "y": 1756,
     "width": 471,
     "height": 353,
-    "label": "Justin Jefferson wasn't high on LSU’s radar... Then one prospect camp changed everything",
-    "brand": "NBD",
+    "label": "Marcus Vale wasn’t high on any recruiter’s radar... Then one prospect camp changed everything",
+    "brand": "Nightly Brief",
     "category": "News",
-    "body": "The prospect camp that put JJ on LSU's radar and changed everything.",
-    "link": "https://youtu.be/S3HB7R9_t5I",
+    "body": "The prospect camp that put MV on Bayfield State’s radar and changed everything.",
     "contentKind": "video",
-    "videoId": "S3HB7R9_t5I",
     "details": [
       {
         "label": "Channel",
-        "value": "NBD"
+        "value": "Nightly Brief"
       },
       {
         "label": "Category",
@@ -819,31 +810,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": 6.1,
-    "sheen": false
+    "sheen": false,
+    "video": "/media/loop-c.mp4"
   },
   {
-    "id": "yt-S4JQzvAFvFE",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/6e398191687eea10c17f006f6a780d0d162c4011-1446x747.png",
-    "poster": "https://i.ytimg.com/vi/S4JQzvAFvFE/maxresdefault.jpg",
+    "id": "film-more-than",
+    "src": "/ph/p2.svg",
+    "poster": "/ph/p2.svg",
     "x": -1639,
     "y": 942,
     "width": 458,
     "height": 237,
-    "label": "Justin Jefferson: It's more to me than catching footballs on Sundays",
-    "brand": "Minnesota Vikings",
+    "label": "Marcus Vale: It’s more to me than catching footballs on Sundays",
+    "brand": "Harbor City Tidewolves",
     "category": "News",
     "body": "On family, community, and why the work off the field matters as much as the catches.",
-    "link": "https://youtu.be/S4JQzvAFvFE",
     "contentKind": "video",
-    "videoId": "S4JQzvAFvFE",
     "details": [
       {
         "label": "Channel",
-        "value": "Minnesota Vikings"
+        "value": "Harbor City Tidewolves"
       },
       {
         "label": "Category",
@@ -851,31 +841,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -5.5,
-    "sheen": false
+    "sheen": false,
+    "video": "/media/loop-a.mp4"
   },
   {
-    "id": "yt-Vc0TONj5zjY",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/2c5c17fdb0ad0495d4c9d3fc7d202f64079b7729-1521x1600.png",
-    "poster": "https://i.ytimg.com/vi/Vc0TONj5zjY/maxresdefault.jpg",
+    "id": "film-off-the-clock",
+    "src": "/ph/p8.svg",
+    "poster": "/ph/p8.svg",
     "x": -828,
     "y": 872,
     "width": 464,
     "height": 488,
-    "label": "We Spent The Day With Justin Jefferson | Off The Clock",
-    "brand": "Blitzfits",
+    "label": "We Spent The Day With Marcus Vale | Off The Clock",
+    "brand": "Fitcheck",
     "category": "Collaboration",
-    "body": "A day off the clock: cars, fits, and film with Blitzfits.",
-    "link": "https://youtu.be/Vc0TONj5zjY",
+    "body": "A day off the clock: cars, fits, and film with Fitcheck.",
     "contentKind": "video",
-    "videoId": "Vc0TONj5zjY",
     "details": [
       {
         "label": "Channel",
-        "value": "Blitzfits"
+        "value": "Fitcheck"
       },
       {
         "label": "Category",
@@ -883,31 +872,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -4.5,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-b.mp4"
   },
   {
-    "id": "yt-apDtCouirC4",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/2b5b17f818d3413a3aa4b6e57eaab19163c84526-1748x1106.png",
-    "poster": "https://i.ytimg.com/vi/apDtCouirC4/maxresdefault.jpg",
+    "id": "film-wired-camp",
+    "src": "/ph/p8.svg",
+    "poster": "/ph/p8.svg",
     "x": -32,
     "y": 950,
     "width": 421,
     "height": 266,
-    "label": "Justin Jefferson Mic'd Up At Top Secret Receiver Camp! “This Ain’t Friendly”",
-    "brand": "Overtime SZN",
+    "label": "Marcus Vale Wired Up At the Invite-Only Receiver Camp",
+    "brand": "Extra Time",
     "category": "Collaboration",
-    "body": "Mic'd up and talking his talk at the invite-only receiver camp.",
-    "link": "https://youtu.be/apDtCouirC4",
+    "body": "Wired up and talking his talk at the invite-only receiver camp.",
     "contentKind": "video",
-    "videoId": "apDtCouirC4",
     "details": [
       {
         "label": "Channel",
-        "value": "Overtime SZN"
+        "value": "Extra Time"
       },
       {
         "label": "Category",
@@ -915,31 +903,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -5.1,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-c.mp4"
   },
   {
-    "id": "yt-dSH2KeP7zvk",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/7cea708ad85a93432bdd099ca634fd0dabe8e5d7-1600x1516.png",
-    "poster": "https://i.ytimg.com/vi/dSH2KeP7zvk/maxresdefault.jpg",
+    "id": "film-two-star",
+    "src": "/ph/p1.svg",
+    "poster": "/ph/p1.svg",
     "x": 753,
     "y": 879,
     "width": 447,
     "height": 424,
-    "label": "How A 2 Star Recruit Became An NFL Superstar",
-    "brand": "Nonstop",
+    "label": "How A 2 Star Recruit Became A Circuit Superstar",
+    "brand": "Pacemaker",
     "category": "News",
     "body": "From two-star recruit to the top of the receiver game.",
-    "link": "https://youtu.be/dSH2KeP7zvk",
     "contentKind": "video",
-    "videoId": "dSH2KeP7zvk",
     "details": [
       {
         "label": "Channel",
-        "value": "Nonstop"
+        "value": "Pacemaker"
       },
       {
         "label": "Category",
@@ -947,31 +934,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": 4.4,
-    "sheen": false
+    "sheen": false,
+    "video": "/media/loop-a.mp4"
   },
   {
-    "id": "yt-qxhu6NisGLY",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/744261b4ac49e5498267f9acf90ec5f727dc04a6-900x583.webp",
-    "poster": "https://i.ytimg.com/vi/qxhu6NisGLY/maxresdefault.jpg",
+    "id": "film-top-100",
+    "src": "/ph/p2.svg",
+    "poster": "/ph/p2.svg",
     "x": 1566,
     "y": 941,
     "width": 494,
     "height": 320,
-    "label": "#2 Justin Jefferson (WR, Vikings) | Top 100 Players of 2023",
-    "brand": "NFL",
+    "label": "#2 Marcus Vale (WR, Tidewolves) | Top 100 Players of 2023",
+    "brand": "SFC",
     "category": "Big Moment",
-    "body": "Peers ranked JJ the No. 2 player in football after his 128-catch, 1,809-yard 2022 season.",
-    "link": "https://youtu.be/qxhu6NisGLY",
+    "body": "Peers ranked MV the No. 2 player in the circuit after his record-setting 2022 season.",
     "contentKind": "video",
-    "videoId": "qxhu6NisGLY",
     "details": [
       {
         "label": "Channel",
-        "value": "NFL"
+        "value": "SFC"
       },
       {
         "label": "Category",
@@ -979,31 +965,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": 6.6,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-b.mp4"
   },
   {
-    "id": "yt-sm5cuNdikww",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/d5dcf0554148560e2a708a5cb243679bdeb8811e-1219x1290.png",
-    "poster": "https://i.ytimg.com/vi/sm5cuNdikww/maxresdefault.jpg",
+    "id": "film-first-td",
+    "src": "/ph/p1.svg",
+    "poster": "/ph/p1.svg",
     "x": -1500,
     "y": -10,
     "width": 490,
     "height": 519,
-    "label": "Justin Jefferson’s Unforgettable First Touchdown in NFL History!",
-    "brand": "FUMBLEFLICK",
+    "label": "Marcus Vale’s Unforgettable First Touchdown!",
+    "brand": "ReplayReel",
     "category": "Big Moment",
     "body": "The first one. Rookie year, and the start of everything.",
-    "link": "https://youtu.be/sm5cuNdikww",
     "contentKind": "video",
-    "videoId": "sm5cuNdikww",
     "details": [
       {
         "label": "Channel",
-        "value": "FUMBLEFLICK"
+        "value": "ReplayReel"
       },
       {
         "label": "Category",
@@ -1011,31 +996,30 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": -3.1,
-    "sheen": true
+    "sheen": true,
+    "video": "/media/loop-c.mp4"
   },
   {
-    "id": "yt-vIsmqdgm_ZM",
-    "src": "https://cdn.sanity.io/images/zil8k06j/production/bb18e35e72dd4d3b9a05564753212be7fd914622-1129x1600.png",
-    "poster": "https://i.ytimg.com/vi/vIsmqdgm_ZM/maxresdefault.jpg",
+    "id": "film-camp-five-star",
+    "src": "/ph/p4.svg",
+    "poster": "/ph/p4.svg",
     "x": -763,
     "y": 74,
     "width": 337,
     "height": 477,
-    "label": "Justin Jefferson’s Secret Receiver Camp For 5-Stars",
-    "brand": "Overtime SZN",
+    "label": "Marcus Vale’s Secret Receiver Camp For 5-Stars",
+    "brand": "Extra Time",
     "category": "Collaboration",
-    "body": "JJ runs routes with the next generation of five-star receivers.",
-    "link": "https://youtu.be/vIsmqdgm_ZM",
+    "body": "MV runs routes with the next generation of five-star receivers.",
     "contentKind": "video",
-    "videoId": "vIsmqdgm_ZM",
     "details": [
       {
         "label": "Channel",
-        "value": "Overtime SZN"
+        "value": "Extra Time"
       },
       {
         "label": "Category",
@@ -1043,10 +1027,11 @@
       },
       {
         "label": "Source",
-        "value": "External"
+        "value": "Concept"
       }
     ],
     "rotation": 2.7,
-    "sheen": false
+    "sheen": false,
+    "video": "/media/loop-a.mp4"
   }
 ]

@@ -63,7 +63,7 @@
   inset: 0;
   opacity: .3;
   pointer-events: none;
-  background: url('https://jjettas.com/textures/paper-grain.webp') center / 330px repeat;
+  background: url('/home/paper-grain.webp') center / 330px repeat;
   mix-blend-mode: multiply;
 }
 .reference-page[data-reference-route="partnerships"] { color: var(--color-ink-deep); }
@@ -82,7 +82,7 @@
 .reference-page [data-reference-rail] { touch-action: pan-y; cursor: grab; }
 .reference-page [data-reference-rail][data-grabbing] { cursor: grabbing; }
 .reference-page [data-off-rule] { transform-origin: left; }
-.reference-page [data-off-meta] [aria-label="Justin Jefferson signature"] { background: url('/routes/signature.svg') center / contain no-repeat; }
+.reference-page [data-off-meta] [aria-label="Marcus Vale signature"] { background: url('/routes/signature.svg') center / contain no-repeat; }
 @media (hover: hover) and (pointer: fine) {
   .reference-page [data-off-card] { cursor: grab; }
   .reference-page [data-off-card][data-grabbing] { cursor: grabbing; }

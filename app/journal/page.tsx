@@ -3,7 +3,7 @@ import Journal from './journal';
 
 export const metadata: Metadata = {
   title: 'Journal',
-  description: 'Moments, collaborations, and stories from Justin Jefferson’s world.',
+  description: 'Moments, collaborations, and stories from Marcus Vale’s fictional world.',
 };
 
 export default function JournalPage() {

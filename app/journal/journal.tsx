@@ -10,11 +10,10 @@ const tileWidth = 3900;
 const tileHeight = 6160;
 const mobileQuery = '(max-width: 767px), (max-width: 900px) and (pointer: coarse)';
 const arrows: Record<string, [number, number]> = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
-const framed = (item: JournalItem) => item.id.startsWith('photo-') || item.id === 'card-prizm-debut';
-const imageUrl = (item: JournalItem, width: number) => {
-  if (item.id === 'cleat-lv') return '/on-field/cleats/cleat-gold-3d.webp';
-  if (!item.src.startsWith('https://cdn.sanity.io/')) return item.src;
-  return `${item.src}?w=${width}&fit=max&fm=webp&q=84`;
+const framed = (item: JournalItem) => item.id.startsWith('photo-') || item.id === 'card-debut';
+const imageUrl = (item: JournalItem, _width: number) => {
+  if (item.id === 'cleat-gold') return '/on-field/cleats/cleat-gold-3d.webp';
+  return item.src;
 };
 
 function JournalField({ select, activeIndex }: { select: (index: number) => void; activeIndex: number }) {
@@ -195,14 +194,14 @@ function JournalDetail({ item, close, step }: { item: JournalItem; close: () => 
       step(event.key === 'ArrowLeft' ? -1 : 1);
     }
     if (event.key !== 'Tab') return;
-    const focusables = [...event.currentTarget.querySelectorAll<HTMLElement>('button, a[href], iframe')].filter((element) => element.offsetWidth > 0 && element.tabIndex !== -1);
+    const focusables = [...event.currentTarget.querySelectorAll<HTMLElement>('button, a[href], video')].filter((element) => element.offsetWidth > 0 && element.tabIndex !== -1);
     const first = focusables[0];
     const last = focusables.at(-1);
     if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
     if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
   }
 
-  const video = item.contentKind === 'video' && !!item.videoId;
+  const video = item.contentKind === 'video' && !!item.video;
   return (
     <div className="journal-detail" data-video={video || undefined} role="dialog" aria-modal="true" aria-labelledby="journal-detail-title" onKeyDown={keyDown} ref={body}>
       <button type="button" className="journal-backdrop" tabIndex={-1} aria-label="Close journal item" onClick={close} />
@@ -215,17 +214,16 @@ function JournalDetail({ item, close, step }: { item: JournalItem; close: () => 
       <article className="journal-card" key={`${item.id}-card`}>
         <div className="journal-folder-tab" aria-hidden="true">
           <SignatureMark /><span>×</span>
-          {item.brand === 'Under Armour' ? <img className="journal-brand" src="/journal/ua.png" alt="" /> : <span>{item.brand || 'JJets'}</span>}
+          <span>{item.brand || 'Vale'}</span>
         </div>
         <div className="journal-card-body">
           {video && (
-            <iframe className="journal-video" src={`https://www.youtube-nocookie.com/embed/${item.videoId}?rel=0&playsinline=1`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen title={item.label} />
+            <video className="journal-video" src={item.video} poster={item.poster} controls playsInline title={item.label} />
           )}
           {!video && <img className="journal-mobile-object" src={imageUrl(item, 900)} alt="" width={item.width} height={item.height} />}
           <h2 id="journal-detail-title" className="heading">{item.label}</h2>
           {item.body && <p>{item.body}</p>}
           <dl>{item.details.map(({ label, value }) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
-          {item.link && <a className="journal-outbound" href={item.link} target="_blank" rel="noreferrer">{item.cta || (video ? 'Watch on YouTube' : 'Explore')}</a>}
         </div>
       </article>
       <div className="journal-step">

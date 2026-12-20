@@ -10,13 +10,13 @@ export default function Terms() {
       title="Terms of Use"
       intro="By accessing this website you agree to these Terms of Use."
       sections={[
-        ['About this site', 'This website is a concept recreation of Justin Jefferson’s personal website. Team and league trademarks belong to their respective owners.'],
-        ['Intellectual property', 'The reference images, video, logos, and other third-party content belong to their respective rights holders. Their appearance in this concept does not grant a license to reuse them.'],
+        ['About this site', 'This website is a fictional concept study of an athlete’s personal site. Marcus Vale, the Harbor City Tidewolves, the Summit Football Circuit and every brand shown are invented. Any resemblance to real people or companies is coincidental.'],
+        ['Intellectual property', 'All imagery, video, logos, and audio on this site are procedurally generated illustrations made for the concept. There are no real photographs or trademarks.'],
         ['Use of the site', 'Use the site lawfully and respect its operation, security, and availability.'],
-        ['Inquiries', <>Messages sent through the <Link prefetch={false} href="/inquiries">Inquiries</Link> page go to the recipients listed on the reference site.</>],
-        ['Disclaimers', 'Statistics, dates, and event details may change. For current details, consult the original sources.'],
-        ['Limitation of liability', 'Third-party links and embeds are governed by the terms of the sites that provide them.'],
-        ['Changes', 'The date above reflects the reference design.'],
+        ['Inquiries', <>The <Link prefetch={false} href="/inquiries">Inquiries</Link> page uses a placeholder address on a reserved example domain. No messages are received.</>],
+        ['Disclaimers', 'Statistics, dates, and event details are fictional and carry no factual meaning.'],
+        ['Limitation of liability', 'This is a non-commercial concept study provided as is. There are no third-party links or embeds.'],
+        ['Changes', 'This page may change as the concept evolves.'],
       ]}
     />
   );

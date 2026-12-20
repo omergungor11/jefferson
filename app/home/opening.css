@@ -109,8 +109,8 @@
   animation: jh-marquee 90s linear infinite;
 }
 
-.jh-hero-track-justin { bottom: 48%; }
-.jh-hero-track-jefferson { top: 52%; animation-direction: reverse; }
+.jh-hero-track-marcus { bottom: 48%; }
+.jh-hero-track-vale { top: 52%; animation-direction: reverse; }
 .jh-hero-track span {
   display: block;
   flex: none;
@@ -122,7 +122,7 @@
   mask: var(--word-mask) center / contain no-repeat;
 }
 
-.jh-hero-track-jefferson span { width: 527.5vh; }
+.jh-hero-track-vale span { width: 527.5vh; }
 
 @keyframes jh-marquee { to { transform: translateX(-50%); } }
 
@@ -617,10 +617,10 @@ body:has(.jh-portrait[data-zoomed="true"]) .jj-header:not(.jj-header-open) { vis
   box-shadow: 0 12px 35px #0009;
 }
 
-.jh-partner-visual[data-index="1"] .jh-gatorade-back {
+.jh-partner-visual[data-index="1"] .jh-tidewell-back {
   transform: translate(calc(-13% + var(--partner-x, 0px)), var(--partner-y, 0px)) rotate(8deg);
 }
-.jh-partner-visual[data-index="1"] .jh-gatorade-front {
+.jh-partner-visual[data-index="1"] .jh-tidewell-front {
   transform: translate(calc(-76% - var(--partner-x, 0px)), calc(-11% + var(--partner-y, 0px))) rotate(-7deg);
 }
 
@@ -709,8 +709,8 @@ body:has(.jh-portrait[data-zoomed="true"]) .jj-header:not(.jj-header-open) { vis
   .jh-hero { position: relative; min-height: 100lvh; clip-path: none; }
   .jh-hero-wordmark { top: 28px; width: 139px; }
   .jh-hero-track { height: 54%; }
-  .jh-hero-track-justin { bottom: 49%; }
-  .jh-hero-track-jefferson { top: 51%; }
+  .jh-hero-track-marcus { bottom: 49%; }
+  .jh-hero-track-vale { top: 51%; }
   .jh-hero-track span { opacity: .22; }
   .jh-portrait { height: 85.6%; bottom: -6%; }
   .jh-portrait[data-zoomed="true"] { --lens-dive: 15; --lens-dive-y: .5svh; }
