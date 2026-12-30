@@ -62,7 +62,7 @@ export function installOnField(root: HTMLElement, signal: AbortSignal) {
   }, { signal });
 
   if (heroVideo && phone()) {
-    heroVideo.src = '/media/loop-a.mp4';
+    heroVideo.src = '/media/highlights.mp4';
   }
   if (total) countOnce(total, 8815, signal);
 

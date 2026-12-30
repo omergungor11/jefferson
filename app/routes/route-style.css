@@ -23,9 +23,10 @@
 .reference-page .heading { letter-spacing: -.015em; }
 .reference-page .numeric {
   font-family: var(--font-display);
-  font-variation-settings: 'wdth' 50, 'wght' 700, 'slnt' 0;
+  font-variation-settings: 'wdth' 83;
+  font-synthesis: none;
   font-feature-settings: 'tnum' 1;
-  font-weight: 700;
+  font-weight: 400;
   letter-spacing: -.01em;
   line-height: .83;
   text-transform: uppercase;

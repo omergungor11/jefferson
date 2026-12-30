@@ -8,7 +8,7 @@
   background: linear-gradient(to bottom, #04020873, transparent 45%), var(--texture-pebble) left top / var(--pebble-tile) var(--pebble-tile), var(--color-purple-deep);
   background-blend-mode: normal, multiply, normal;
 }
-.inquiries-title { position: absolute; top: 34px; inset-inline: 0; text-align: center; font-size: 20px; font-variation-settings: 'wdth' 75, 'wght' 700, 'slnt' 0; }
+.inquiries-title { position: absolute; top: 34px; inset-inline: 0; text-align: center; font-size: 20px; font-variation-settings: 'wdth' 100; }
 .inquiries-content { width: 100%; max-width: 1560px; }
 .inquiries-headline {
   text-align: center;

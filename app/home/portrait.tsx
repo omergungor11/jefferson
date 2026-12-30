@@ -39,9 +39,12 @@ export default function Portrait({ introduce, video, mobileVideo }: { introduce:
     if (!element || !element.parentElement) return;
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     let visible = false;
+    const lenses = element.parentElement.querySelectorAll("video");
     const update = () => {
-      if (!visible || document.hidden || motion.matches) element.pause();
-      else void element.play().catch(() => {});
+      for (const lens of lenses) {
+        if (!visible || document.hidden || motion.matches) lens.pause();
+        else void lens.play().catch(() => {});
+      }
     };
     const observer = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
@@ -56,7 +59,7 @@ export default function Portrait({ introduce, video, mobileVideo }: { introduce:
       element.removeEventListener("canplay", update);
       document.removeEventListener("visibilitychange", update);
       motion.removeEventListener("change", update);
-      element.pause();
+      for (const lens of lenses) lens.pause();
     };
   }, []);
 
@@ -193,6 +196,10 @@ export default function Portrait({ introduce, video, mobileVideo }: { introduce:
       <canvas ref={canvas} width={1200} height={864} aria-hidden="true" />
       <div className="jh-lenses" data-ready={videoReady} aria-hidden="true">
         {video && <video ref={media} muted loop playsInline preload="auto" onPlaying={() => setVideoReady(true)} onError={() => setVideoReady(false)}>
+          <source media="(max-width: 900px)" src={mobileVideo} type="video/mp4" />
+          <source src={video} type="video/mp4" />
+        </video>}
+        {video && <video className="jh-lens-left" muted loop playsInline preload="auto">
           <source media="(max-width: 900px)" src={mobileVideo} type="video/mp4" />
           <source src={video} type="video/mp4" />
         </video>}

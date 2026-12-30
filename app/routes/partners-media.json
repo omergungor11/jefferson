@@ -10,153 +10,153 @@
     "featuredOrder": 10,
     "gallery": [
       {
-        "src": "/ph/p4.svg",
-        "width": 4320,
-        "height": 2880,
-        "alt": "Northform campaign visual 1 (illustration)"
+        "src": "/photo/studio-01.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Northform campaign visual 1"
       },
       {
-        "src": "/ph/p1.svg",
-        "width": 4000,
-        "height": 2667,
-        "alt": "Northform campaign visual 2 (illustration)"
+        "src": "/photo/game-22.webp",
+        "width": 1152,
+        "height": 972,
+        "alt": "Northform campaign visual 2"
       },
       {
-        "src": "/ph/p8.svg",
-        "width": 4000,
-        "height": 2667,
-        "alt": "Northform campaign visual 3 (illustration)"
-      },
-      {
-        "src": "",
-        "width": 1920,
-        "height": 1080,
-        "alt": "Northform campaign visual 4 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-b.mp4"
-      },
-      {
-        "src": "/ph/p8.svg",
-        "width": 4000,
-        "height": 2667,
-        "alt": "Northform campaign visual 5 (illustration)"
-      },
-      {
-        "src": "/ph/p1.svg",
-        "width": 4000,
-        "height": 2667,
-        "alt": "Northform campaign visual 6 (illustration)"
-      },
-      {
-        "src": "/ph/p4.svg",
-        "width": 2880,
-        "height": 4320,
-        "alt": "Northform campaign visual 7 (illustration)"
-      },
-      {
-        "src": "/ph/p1.svg",
-        "width": 4320,
-        "height": 2880,
-        "alt": "Northform campaign visual 8 (illustration)"
+        "src": "/photo/field-02.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Northform campaign visual 3"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Northform campaign visual 9 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-b.mp4"
+        "alt": "Northform campaign visual 4",
+        "loopUrl": "/media/clip-06.mp4",
+        "playUrl": "/media/clip-06.mp4"
       },
       {
-        "src": "/ph/p5.svg",
-        "width": 4320,
-        "height": 2880,
-        "alt": "Northform campaign visual 10 (illustration)"
+        "src": "/photo/studio-02.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Northform campaign visual 5"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 4320,
-        "height": 2880,
-        "alt": "Northform campaign visual 11 (illustration)"
+        "src": "/photo/game-02.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Northform campaign visual 6"
       },
       {
-        "src": "/ph/p7.svg",
-        "width": 4320,
-        "height": 2880,
-        "alt": "Northform campaign visual 12 (illustration)"
+        "src": "/photo/field-03.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Northform campaign visual 7"
       },
       {
-        "src": "/ph/p2.svg",
-        "width": 5306,
-        "height": 6633,
-        "alt": "Northform campaign visual 13 (illustration)"
-      },
-      {
-        "src": "/ph/p3.svg",
-        "width": 4320,
-        "height": 2880,
-        "alt": "Northform campaign visual 14 (illustration)"
+        "src": "/photo/game-11.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Northform campaign visual 8"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Northform campaign visual 15 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-b.mp4"
+        "alt": "Northform campaign visual 9",
+        "loopUrl": "/media/clip-05.mp4",
+        "playUrl": "/media/clip-05.mp4"
       },
       {
-        "src": "/ph/p1.svg",
-        "width": 4320,
-        "height": 2880,
-        "alt": "Northform campaign visual 16 (illustration)"
+        "src": "/photo/ball-01.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Northform campaign visual 10"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 4000,
-        "height": 2667,
-        "alt": "Northform campaign visual 17 (illustration)"
+        "src": "/photo/game-12.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Northform campaign visual 11"
       },
       {
-        "src": "/ph/p6.svg",
-        "width": 2880,
-        "height": 4320,
-        "alt": "Northform campaign visual 18 (illustration)"
+        "src": "/photo/game-23.webp",
+        "width": 1170,
+        "height": 1350,
+        "alt": "Northform campaign visual 12"
       },
       {
-        "src": "/ph/p7.svg",
-        "width": 2326,
-        "height": 3489,
-        "alt": "Northform campaign visual 19 (illustration)"
+        "src": "/photo/ball-02.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Northform campaign visual 13"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 4096,
-        "height": 2728,
-        "alt": "Northform campaign visual 20 (illustration)"
+        "src": "/photo/game-16.webp",
+        "width": 1500,
+        "height": 866,
+        "alt": "Northform campaign visual 14"
       },
       {
-        "src": "/ph/p8.svg",
-        "width": 2252,
-        "height": 3153,
-        "alt": "Northform campaign visual 21 (illustration)"
+        "src": "",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Northform campaign visual 15",
+        "loopUrl": "/media/clip-04.mp4",
+        "playUrl": "/media/clip-04.mp4"
       },
       {
-        "src": "/ph/p7.svg",
-        "width": 5306,
-        "height": 6633,
-        "alt": "Northform campaign visual 22 (illustration)"
+        "src": "/photo/game-24.webp",
+        "width": 1170,
+        "height": 1134,
+        "alt": "Northform campaign visual 16"
+      },
+      {
+        "src": "/photo/camp-06.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Northform campaign visual 17"
+      },
+      {
+        "src": "/photo/life-16.webp",
+        "width": 1116,
+        "height": 1674,
+        "alt": "Northform campaign visual 18"
+      },
+      {
+        "src": "/photo/life-06.webp",
+        "width": 1500,
+        "height": 1508,
+        "alt": "Northform campaign visual 19"
+      },
+      {
+        "src": "/photo/life-10.webp",
+        "width": 1248,
+        "height": 1875,
+        "alt": "Northform campaign visual 20"
+      },
+      {
+        "src": "/photo/life-17.webp",
+        "width": 1500,
+        "height": 1535,
+        "alt": "Northform campaign visual 21"
+      },
+      {
+        "src": "/photo/life-bw-04.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Northform campaign visual 22"
       }
     ],
     "heroImageAlt": "Northform",
-    "heroImageUrl": "/ph/p1.svg",
+    "heroImageUrl": "/photo/studio-01.webp",
     "homeHero": "custom",
     "listOrder": 10,
     "name": "Northform",
     "slug": "northform",
     "videoFirst": false,
-    "videoPreviewUrl": "/media/loop-b.mp4",
-    "videoUrl": "/media/loop-c.mp4"
+    "videoPreviewUrl": "/media/clip-04.mp4",
+    "videoUrl": "/media/highlights.mp4"
   },
   {
     "_id": "partnership.tidewell",
@@ -172,84 +172,84 @@
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Tidewell campaign visual 1 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-a.mp4"
+        "alt": "Tidewell campaign visual 1",
+        "loopUrl": "/media/clip-01.mp4",
+        "playUrl": "/media/clip-01.mp4"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 1134,
-        "height": 1419,
-        "alt": "Tidewell campaign visual 2 (illustration)"
-      },
-      {
-        "src": "",
-        "width": 1920,
-        "height": 1080,
-        "alt": "Tidewell campaign visual 3 (illustration)",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-c.mp4"
-      },
-      {
-        "src": "/ph/p8.svg",
-        "width": 1134,
-        "height": 1419,
-        "alt": "Tidewell campaign visual 4 (illustration)"
+        "src": "/photo/drink-01.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Tidewell campaign visual 2"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Tidewell campaign visual 5 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "alt": "Tidewell campaign visual 3",
+        "loopUrl": "/media/clip-08.mp4",
+        "playUrl": "/media/clip-08.mp4"
+      },
+      {
+        "src": "/photo/drink-03.webp",
+        "width": 1500,
+        "height": 1875,
+        "alt": "Tidewell campaign visual 4"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Tidewell campaign visual 6 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-b.mp4",
-        "playPhoneUrl": "/media/loop-b.mp4"
+        "alt": "Tidewell campaign visual 5",
+        "loopUrl": "/media/clip-06.mp4",
+        "playUrl": "/media/clip-06.mp4",
+        "playPhoneUrl": "/media/clip-06.mp4"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Tidewell campaign visual 7 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-a.mp4"
+        "alt": "Tidewell campaign visual 6",
+        "loopUrl": "/media/clip-02.mp4",
+        "playUrl": "/media/clip-02.mp4",
+        "playPhoneUrl": "/media/clip-02.mp4"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Tidewell campaign visual 8 (illustration)",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-a.mp4"
+        "alt": "Tidewell campaign visual 7",
+        "loopUrl": "/media/clip-07.mp4",
+        "playUrl": "/media/clip-07.mp4"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Tidewell campaign visual 9 (illustration)",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "alt": "Tidewell campaign visual 8",
+        "loopUrl": "/media/clip-04.mp4",
+        "playUrl": "/media/clip-04.mp4"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Tidewell campaign visual 10 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-c.mp4"
+        "alt": "Tidewell campaign visual 9",
+        "loopUrl": "/media/clip-01.mp4",
+        "playUrl": "/media/clip-01.mp4",
+        "playPhoneUrl": "/media/clip-01.mp4"
+      },
+      {
+        "src": "",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Tidewell campaign visual 10",
+        "loopUrl": "/media/clip-05.mp4",
+        "playUrl": "/media/clip-05.mp4"
       }
     ],
     "heroImageAlt": "Marcus Vale — Tidewell",
-    "heroImageUrl": "/ph/p8.svg",
+    "heroImageUrl": "/photo/drink-03.webp",
     "homeHero": "custom",
     "listOrder": 20,
     "name": "Tidewell",
@@ -272,42 +272,42 @@
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Zestly campaign visual 1 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "alt": "Zestly campaign visual 1",
+        "loopUrl": "/media/clip-03.mp4",
+        "playUrl": "/media/clip-03.mp4",
+        "playPhoneUrl": "/media/clip-03.mp4"
       },
       {
-        "src": "/ph/p8.svg",
-        "width": 1272,
-        "height": 677,
-        "alt": "Zestly campaign visual 2 (illustration)"
-      },
-      {
-        "src": "",
-        "width": 1920,
-        "height": 1080,
-        "alt": "Zestly campaign visual 3 (illustration)",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-b.mp4"
-      },
-      {
-        "src": "/ph/p4.svg",
-        "width": 3024,
-        "height": 4032,
-        "alt": "Zestly campaign visual 4 (illustration)"
+        "src": "/photo/life-12.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Zestly campaign visual 2"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Zestly campaign visual 5 (illustration)",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-c.mp4"
+        "alt": "Zestly campaign visual 3",
+        "loopUrl": "/media/clip-02.mp4",
+        "playUrl": "/media/clip-02.mp4"
+      },
+      {
+        "src": "/photo/life-18.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Zestly campaign visual 4"
+      },
+      {
+        "src": "",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Zestly campaign visual 5",
+        "loopUrl": "/media/clip-04.mp4",
+        "playUrl": "/media/clip-04.mp4"
       }
     ],
     "heroImageAlt": "Marcus Vale in the blue Zestly jumpsuit",
-    "heroImageUrl": "/ph/p8.svg",
+    "heroImageUrl": "/photo/life-12.webp",
     "homeHero": "image",
     "listOrder": 25,
     "name": "Zestly",
@@ -327,58 +327,58 @@
     "featuredOrder": 30,
     "gallery": [
       {
-        "src": "/ph/p6.svg",
-        "width": 2000,
-        "height": 1319,
-        "alt": "Oatfield Foods campaign visual 1 (illustration)"
+        "src": "/photo/food-01.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Oatfield Foods campaign visual 1"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 2048,
-        "height": 2048,
-        "alt": "Oatfield Foods campaign visual 2 (illustration)"
+        "src": "/photo/food-02.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Oatfield Foods campaign visual 2"
       },
       {
-        "src": "/ph/p6.svg",
-        "width": 2048,
-        "height": 2048,
-        "alt": "Oatfield Foods campaign visual 3 (illustration)"
+        "src": "/photo/food-03.webp",
+        "width": 1326,
+        "height": 1875,
+        "alt": "Oatfield Foods campaign visual 3"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 1440,
-        "height": 1800,
-        "alt": "Oatfield Foods campaign visual 4 (illustration)"
+        "src": "/photo/food-04.webp",
+        "width": 1406,
+        "height": 1875,
+        "alt": "Oatfield Foods campaign visual 4"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 3000,
-        "height": 2000,
-        "alt": "Oatfield Foods campaign visual 5 (illustration)"
+        "src": "/photo/game-24.webp",
+        "width": 1170,
+        "height": 1134,
+        "alt": "Oatfield Foods campaign visual 5"
       },
       {
-        "src": "/ph/p5.svg",
-        "width": 1440,
-        "height": 1440,
-        "alt": "Oatfield Foods campaign visual 6 (illustration)"
+        "src": "/photo/game-07.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Oatfield Foods campaign visual 6"
       },
       {
-        "src": "/ph/p8.svg",
-        "width": 3000,
-        "height": 2000,
-        "alt": "Oatfield Foods campaign visual 7 (illustration)"
+        "src": "/photo/game-02.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Oatfield Foods campaign visual 7"
       }
     ],
     "heroImageAlt": "Marcus Vale's Oatfield Foods cereal boxes — Honey Crunch Squares, Vale Mix, and Shuffle Crunch",
-    "heroImageUrl": "/ph/p1.svg",
+    "heroImageUrl": "/photo/food-01.webp",
     "homeHero": "image",
     "listOrder": 30,
     "name": "Oatfield Foods",
     "slug": "oatfield",
     "videoFirst": false,
-    "videoPreviewUrl": "/media/loop-b.mp4",
-    "videoUrl": "/media/loop-b.mp4",
-    "videoPhoneUrl": "/media/loop-b.mp4"
+    "videoPreviewUrl": "/media/clip-01.mp4",
+    "videoUrl": "/media/highlights.mp4",
+    "videoPhoneUrl": "/media/highlights.mp4"
   },
   {
     "_id": "partnership.optara",
@@ -394,56 +394,56 @@
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Optara campaign visual 1 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-a.mp4"
+        "alt": "Optara campaign visual 1",
+        "loopUrl": "/media/clip-05.mp4",
+        "playUrl": "/media/clip-05.mp4"
       },
       {
-        "src": "/ph/p5.svg",
-        "width": 1600,
-        "height": 2400,
-        "alt": "Optara campaign visual 2 (illustration)"
+        "src": "/photo/shades-01.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Optara campaign visual 2"
       },
       {
-        "src": "/ph/p3.svg",
-        "width": 1600,
-        "height": 2400,
-        "alt": "Optara campaign visual 3 (illustration)"
+        "src": "/photo/shades-02.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Optara campaign visual 3"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 1600,
-        "height": 2400,
-        "alt": "Optara campaign visual 4 (illustration)"
+        "src": "/photo/shades-04.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Optara campaign visual 4"
       },
       {
-        "src": "/ph/p5.svg",
-        "width": 1600,
-        "height": 2400,
-        "alt": "Optara campaign visual 5 (illustration)"
+        "src": "/photo/shades-03.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Optara campaign visual 5"
       },
       {
-        "src": "/ph/p6.svg",
-        "width": 1600,
-        "height": 2400,
-        "alt": "Optara campaign visual 6 (illustration)"
+        "src": "/photo/shades-05.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Optara campaign visual 6"
       },
       {
-        "src": "/ph/p6.svg",
-        "width": 1201,
-        "height": 1500,
-        "alt": "Optara campaign visual 7 (illustration)"
+        "src": "/photo/life-07.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Optara campaign visual 7"
       }
     ],
     "heroImageAlt": "Optara",
-    "heroImageUrl": "/ph/p4.svg",
+    "heroImageUrl": "/photo/shades-01.webp",
     "homeHero": "custom",
     "listOrder": 40,
     "name": "Optara",
     "slug": "optara",
     "videoFirst": false,
-    "videoPreviewUrl": "/media/loop-a.mp4",
-    "videoUrl": "/media/loop-b.mp4"
+    "videoPreviewUrl": "/media/clip-01.mp4",
+    "videoUrl": "/media/highlights.mp4"
   },
   {
     "_id": "partnership.crisp-crown",
@@ -456,14 +456,14 @@
     "featuredOrder": 50,
     "gallery": [
       {
-        "src": "/ph/p6.svg",
-        "width": 1280,
-        "height": 1920,
-        "alt": "Crisp Crown campaign visual 1 (illustration)"
+        "src": "/photo/food-01.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Crisp Crown campaign visual 1"
       }
     ],
     "heroImageAlt": "Crisp Crown",
-    "heroImageUrl": "/ph/p5.svg",
+    "heroImageUrl": "/photo/food-03.webp",
     "homeHero": "custom",
     "listOrder": 50,
     "name": "Crisp Crown",
@@ -483,74 +483,74 @@
     "featuredOrder": 50,
     "gallery": [
       {
-        "src": "/ph/p1.svg",
-        "width": 1170,
-        "height": 1303,
-        "alt": "Pulsewave campaign visual 1 (illustration)"
+        "src": "/photo/audio-01.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Pulsewave campaign visual 1"
       },
       {
-        "src": "/ph/p3.svg",
-        "width": 1170,
-        "height": 1300,
-        "alt": "Pulsewave campaign visual 2 (illustration)"
+        "src": "/photo/audio-02.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Pulsewave campaign visual 2"
       },
       {
-        "src": "/ph/p3.svg",
-        "width": 1170,
-        "height": 1299,
-        "alt": "Pulsewave campaign visual 3 (illustration)"
+        "src": "/photo/life-04.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Pulsewave campaign visual 3"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 1170,
-        "height": 1300,
-        "alt": "Pulsewave campaign visual 4 (illustration)"
+        "src": "/photo/audio-03.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Pulsewave campaign visual 4"
       },
       {
-        "src": "/ph/p3.svg",
-        "width": 1170,
-        "height": 1299,
-        "alt": "Pulsewave campaign visual 5 (illustration)"
+        "src": "/photo/life-16.webp",
+        "width": 1116,
+        "height": 1674,
+        "alt": "Pulsewave campaign visual 5"
       },
       {
-        "src": "/ph/p8.svg",
-        "width": 1080,
-        "height": 1433,
-        "alt": "Pulsewave campaign visual 6 (illustration)"
+        "src": "/photo/audio-04.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Pulsewave campaign visual 6"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 1080,
-        "height": 1432,
-        "alt": "Pulsewave campaign visual 7 (illustration)"
+        "src": "/photo/life-10.webp",
+        "width": 1248,
+        "height": 1875,
+        "alt": "Pulsewave campaign visual 7"
       },
       {
-        "src": "/ph/p2.svg",
-        "width": 2880,
+        "src": "/photo/life-08.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Pulsewave campaign visual 8"
+      },
+      {
+        "src": "/photo/life-19.webp",
+        "width": 1324,
+        "height": 1875,
+        "alt": "Pulsewave campaign visual 9"
+      },
+      {
+        "src": "/photo/life-15.webp",
+        "width": 1500,
         "height": 1500,
-        "alt": "Pulsewave campaign visual 8 (illustration)"
+        "alt": "Pulsewave campaign visual 10"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 1170,
-        "height": 1463,
-        "alt": "Pulsewave campaign visual 9 (illustration)"
-      },
-      {
-        "src": "/ph/p4.svg",
-        "width": 1170,
-        "height": 1463,
-        "alt": "Pulsewave campaign visual 10 (illustration)"
-      },
-      {
-        "src": "/ph/p8.svg",
-        "width": 1170,
-        "height": 1463,
-        "alt": "Pulsewave campaign visual 11 (illustration)"
+        "src": "/photo/life-bw-02.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Pulsewave campaign visual 11"
       }
     ],
     "heroImageAlt": "Crystal-studded Pulsewave Studio headphones with white sherpa ear cushions",
-    "heroImageUrl": "/ph/p4.svg",
+    "heroImageUrl": "/photo/audio-02.webp",
     "homeHero": null,
     "listOrder": 60,
     "name": "Pulsewave",
@@ -573,26 +573,26 @@
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Hearthmade campaign visual 1 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-b.mp4",
-        "playPhoneUrl": "/media/loop-b.mp4"
+        "alt": "Hearthmade campaign visual 1",
+        "loopUrl": "/media/clip-04.mp4",
+        "playUrl": "/media/clip-04.mp4",
+        "playPhoneUrl": "/media/clip-04.mp4"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 1170,
-        "height": 1455,
-        "alt": "Hearthmade campaign visual 2 (illustration)"
+        "src": "/photo/drive-07.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Hearthmade campaign visual 2"
       },
       {
-        "src": "/ph/p7.svg",
-        "width": 1920,
-        "height": 1128,
-        "alt": "Hearthmade campaign visual 3 (illustration)"
+        "src": "/photo/drive-08.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Hearthmade campaign visual 3"
       }
     ],
     "heroImageAlt": "Hearthmade",
-    "heroImageUrl": "/ph/p3.svg",
+    "heroImageUrl": "/photo/drive-07.webp",
     "homeHero": null,
     "listOrder": 70,
     "name": "Hearthmade",
@@ -612,22 +612,22 @@
     "featuredOrder": 90,
     "gallery": [
       {
-        "src": "/ph/p1.svg",
-        "width": 675,
-        "height": 450,
-        "alt": "Anchor Trust campaign visual 1 (illustration)"
+        "src": "/photo/game-14.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Anchor Trust campaign visual 1"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Anchor Trust campaign visual 2 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-b.mp4"
+        "alt": "Anchor Trust campaign visual 2",
+        "loopUrl": "/media/clip-06.mp4",
+        "playUrl": "/media/clip-06.mp4"
       }
     ],
     "heroImageAlt": "Anchor Trust",
-    "heroImageUrl": "/ph/p3.svg",
+    "heroImageUrl": "/photo/game-20.webp",
     "homeHero": null,
     "listOrder": 90,
     "name": "Anchor Trust",
@@ -650,25 +650,25 @@
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Gridline Sports campaign visual 1 (illustration)",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-c.mp4"
+        "alt": "Gridline Sports campaign visual 1",
+        "loopUrl": "/media/clip-07.mp4",
+        "playUrl": "/media/clip-07.mp4"
       },
       {
-        "src": "/ph/p3.svg",
-        "width": 2560,
-        "height": 1440,
-        "alt": "Gridline Sports campaign visual 2 (illustration)"
+        "src": "/photo/game-01.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Gridline Sports campaign visual 2"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 1080,
-        "height": 1350,
-        "alt": "Gridline Sports campaign visual 3 (illustration)"
+        "src": "/photo/game-10.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Gridline Sports campaign visual 3"
       }
     ],
     "heroImageAlt": "Gridline Sports",
-    "heroImageUrl": "/ph/p2.svg",
+    "heroImageUrl": "/photo/card-01.webp",
     "homeHero": null,
     "listOrder": 100,
     "name": "Gridline Sports",
@@ -691,33 +691,33 @@
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Hot Slice campaign visual 1 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "alt": "Hot Slice campaign visual 1",
+        "loopUrl": "/media/clip-08.mp4",
+        "playUrl": "/media/clip-08.mp4",
+        "playPhoneUrl": "/media/clip-08.mp4"
       },
       {
-        "src": "/ph/p5.svg",
-        "width": 350,
-        "height": 677,
-        "alt": "Hot Slice campaign visual 2 (illustration)"
-      },
-      {
-        "src": "",
-        "width": 1920,
-        "height": 1080,
-        "alt": "Hot Slice campaign visual 3 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "src": "/photo/camp-06.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Hot Slice campaign visual 2"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Hot Slice campaign visual 4 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-b.mp4"
+        "alt": "Hot Slice campaign visual 3",
+        "loopUrl": "/media/clip-06.mp4",
+        "playUrl": "/media/clip-06.mp4",
+        "playPhoneUrl": "/media/clip-06.mp4"
+      },
+      {
+        "src": "",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Hot Slice campaign visual 4",
+        "loopUrl": "/media/clip-02.mp4",
+        "playUrl": "/media/clip-02.mp4"
       }
     ],
     "heroImageAlt": null,
@@ -744,55 +744,55 @@
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Alder & Finch campaign visual 1 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-c.mp4"
+        "alt": "Alder & Finch campaign visual 1",
+        "loopUrl": "/media/clip-04.mp4",
+        "playUrl": "/media/clip-04.mp4"
       },
       {
-        "src": "/ph/p5.svg",
-        "width": 1080,
-        "height": 1440,
-        "alt": "Alder & Finch campaign visual 2 (illustration)"
+        "src": "/photo/life-01.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Alder & Finch campaign visual 2"
       },
       {
-        "src": "/ph/p2.svg",
-        "width": 1080,
-        "height": 1440,
-        "alt": "Alder & Finch campaign visual 3 (illustration)"
-      },
-      {
-        "src": "",
-        "width": 1920,
-        "height": 1080,
-        "alt": "Alder & Finch campaign visual 4 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-c.mp4"
-      },
-      {
-        "src": "/ph/p4.svg",
-        "width": 1080,
-        "height": 1440,
-        "alt": "Alder & Finch campaign visual 5 (illustration)"
+        "src": "/photo/life-08.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Alder & Finch campaign visual 3"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Alder & Finch campaign visual 6 (illustration)",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-a.mp4"
+        "alt": "Alder & Finch campaign visual 4",
+        "loopUrl": "/media/clip-08.mp4",
+        "playUrl": "/media/clip-08.mp4"
       },
       {
-        "src": "/ph/p2.svg",
-        "width": 1080,
-        "height": 1440,
-        "alt": "Alder & Finch campaign visual 7 (illustration)"
+        "src": "/photo/life-03.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Alder & Finch campaign visual 5"
       },
       {
-        "src": "/ph/p5.svg",
-        "width": 1080,
-        "height": 1440,
-        "alt": "Alder & Finch campaign visual 8 (illustration)"
+        "src": "",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Alder & Finch campaign visual 6",
+        "loopUrl": "/media/clip-06.mp4",
+        "playUrl": "/media/clip-06.mp4"
+      },
+      {
+        "src": "/photo/life-bw-01.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Alder & Finch campaign visual 7"
+      },
+      {
+        "src": "/photo/life-05.webp",
+        "width": 1250,
+        "height": 1875,
+        "alt": "Alder & Finch campaign visual 8"
       }
     ],
     "heroImageAlt": null,
@@ -816,41 +816,41 @@
     "featuredOrder": null,
     "gallery": [
       {
-        "src": "/ph/p5.svg",
-        "width": 1280,
-        "height": 720,
-        "alt": "Dreamgrid campaign visual 1 (illustration)"
+        "src": "/photo/life-11.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Dreamgrid campaign visual 1"
       },
       {
-        "src": "/ph/p4.svg",
-        "width": 2000,
-        "height": 1600,
-        "alt": "Dreamgrid campaign visual 2 (illustration)"
-      },
-      {
-        "src": "",
-        "width": 1920,
-        "height": 1080,
-        "alt": "Dreamgrid campaign visual 3 (illustration)",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-a.mp4"
+        "src": "/photo/life-13.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Dreamgrid campaign visual 2"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Dreamgrid campaign visual 4 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-c.mp4"
+        "alt": "Dreamgrid campaign visual 3",
+        "loopUrl": "/media/clip-08.mp4",
+        "playUrl": "/media/clip-08.mp4"
       },
       {
         "src": "",
         "width": 1920,
         "height": 1080,
-        "alt": "Dreamgrid campaign visual 5 (illustration)",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "alt": "Dreamgrid campaign visual 4",
+        "loopUrl": "/media/clip-03.mp4",
+        "playUrl": "/media/clip-03.mp4"
+      },
+      {
+        "src": "",
+        "width": 1920,
+        "height": 1080,
+        "alt": "Dreamgrid campaign visual 5",
+        "loopUrl": "/media/clip-06.mp4",
+        "playUrl": "/media/clip-06.mp4",
+        "playPhoneUrl": "/media/clip-06.mp4"
       }
     ],
     "heroImageAlt": null,
@@ -860,7 +860,7 @@
     "name": "Dreamgrid",
     "slug": "dreamgrid",
     "videoFirst": true,
-    "videoPreviewUrl": "/media/loop-a.mp4",
-    "videoUrl": "/media/loop-b.mp4"
+    "videoPreviewUrl": "/media/clip-02.mp4",
+    "videoUrl": "/media/highlights.mp4"
   }
 ]

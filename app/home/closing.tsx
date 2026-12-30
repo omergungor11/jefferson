@@ -94,7 +94,7 @@ export default function HomeClosing() {
 
   return (
     <section className="make-a-play" data-section="make-a-play" data-theme="tone-light" ref={section}>
-      <h2 className="display"><span>27 is gonna go out there</span><span>and make a play</span></h2>
+      <h2 className="display"><span>1 is gonna go out there</span><span>and make a play</span></h2>
       <div className="play-rail" onPointerDown={pointerDown} onPointerMove={pointerMove} onPointerUp={pointerEnd} onPointerCancel={pointerEnd} onLostPointerCapture={pointerEnd}
         onPointerLeave={(event) => { if (!event.currentTarget.hasPointerCapture(event.pointerId)) pointerEnd(event); }}
         onClickCapture={(event) => {

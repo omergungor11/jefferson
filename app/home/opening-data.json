@@ -1,8 +1,8 @@
 {
   "heroCopy": "From a small river town to the red-carpet runway. Every move Marcus makes carries intention, style, and a story you don't see on the field.",
   "cardCopy": "The 2020 first-round pick out of Bayfield State who rewrote the record books — the rookie card that marked the start of a generational career.",
-  "heroVideo": "/media/loop-a.mp4",
-  "heroVideoMobile": "/media/loop-a.mp4",
+  "heroVideo": "/media/clip-03.mp4",
+  "heroVideoMobile": "/media/clip-03.mp4",
   "quoteLines": [
     "I want people to",
     "remember me for",
@@ -11,15 +11,15 @@
   "quoteBody": "More than routes, more than records, more than the game itself. Writing a story that outlasts every snap, every season, every era.",
   "quotePhotos": [
     {
-      "src": "/ph/p4.svg",
+      "src": "/photo/life-08.webp",
       "alt": "Marcus Vale"
     },
     {
-      "src": "/ph/p8.svg",
+      "src": "/photo/life-bw-01.webp",
       "alt": "Marcus Vale"
     },
     {
-      "src": "/ph/p3.svg",
+      "src": "/photo/life-03.webp",
       "alt": "Marcus Vale"
     }
   ],
@@ -27,42 +27,42 @@
     {
       "title": "The Bayfield Bowl",
       "stat": "12 REC · 198 YDS · 3 TD",
-      "image": "/ph/p3.svg",
-      "video": "/media/loop-c.mp4",
-      "videoMobile": "/media/loop-c.mp4",
-      "preview": "/media/loop-c.mp4"
+      "image": "/photo/card-01.webp",
+      "video": "/media/highlights.mp4",
+      "videoMobile": "/media/highlights.mp4",
+      "preview": "/media/clip-05.mp4"
     },
     {
       "title": "Rookie Season Record",
       "stat": "76 REC · 1,185 YDS · 6 TD",
-      "image": "/ph/p2.svg",
-      "video": "/media/loop-c.mp4",
-      "videoMobile": "/media/loop-c.mp4",
-      "preview": "/media/loop-c.mp4"
+      "image": "/photo/card-02.webp",
+      "video": "/media/clip-08.mp4",
+      "videoMobile": "/media/clip-08.mp4",
+      "preview": "/media/clip-08.mp4"
     },
     {
       "title": "The Catch",
       "stat": "4TH & 12 · 29-YARD ONE-HANDED GRAB",
-      "image": "/ph/p3.svg",
-      "video": "/media/loop-a.mp4",
-      "videoMobile": "/media/loop-a.mp4",
-      "preview": "/media/loop-a.mp4"
+      "image": "/photo/card-03.webp",
+      "video": "/media/clip-04.mp4",
+      "videoMobile": "/media/clip-04.mp4",
+      "preview": "/media/clip-04.mp4"
     },
     {
       "title": "SFC Offensive Player of the Year",
       "stat": "118 REC · 1,622 YDS · 11 TD",
-      "image": "/ph/p6.svg",
-      "video": "/media/loop-a.mp4",
-      "videoMobile": "/media/loop-a.mp4",
-      "preview": "/media/loop-a.mp4"
+      "image": "/photo/card-04.webp",
+      "video": "/media/clip-01.mp4",
+      "videoMobile": "/media/clip-01.mp4",
+      "preview": "/media/clip-01.mp4"
     },
     {
       "title": "All-Circuit Selection",
       "stat": "4× Selection · 2020–2024",
-      "image": "/ph/p1.svg",
-      "video": "/media/loop-c.mp4",
-      "videoMobile": "/media/loop-c.mp4",
-      "preview": "/media/loop-c.mp4"
+      "image": "/photo/card-05.webp",
+      "video": "/media/clip-07.mp4",
+      "videoMobile": "/media/clip-07.mp4",
+      "preview": "/media/clip-07.mp4"
     }
   ],
   "foundation": {
@@ -73,23 +73,23 @@
     "ctaUrl": "/foundation",
     "gallery": [
       {
-        "src": "/ph/p3.svg",
+        "src": "/photo/camp-06.webp",
         "alt": "Marcus with campers on the field"
       },
       {
-        "src": "/ph/p1.svg",
+        "src": "/photo/camp-03.webp",
         "alt": "Young athletes at the camp"
       },
       {
-        "src": "/ph/p4.svg",
+        "src": "/photo/drive-04.webp",
         "alt": "Marcus Vale handing a young girl a backpack at the Vale Foundation Backpack Drive"
       },
       {
-        "src": "/ph/p6.svg",
+        "src": "/photo/camp-01.webp",
         "alt": "Marcus doing the slide at youth camp"
       },
       {
-        "src": "/ph/p5.svg",
+        "src": "/photo/drive-01.webp",
         "alt": "Marcus Vale with volunteers and families at the Vale Foundation Turkey Drive"
       }
     ]
@@ -98,37 +98,37 @@
     {
       "name": "Northform",
       "description": "The signature partnership. Marcus is the face of Northform football — custom game-day cleats, design sessions at the Northform studio, and a say in where the footwear goes next.",
-      "heroImageUrl": "/ph/p1.svg",
+      "heroImageUrl": "/cut/cleat-gold.webp",
       "heroImageAlt": "Northform"
     },
     {
       "name": "Tidewell",
       "description": "Long-running hydration partner, with Tidewell campaigns, sideline visibility, and a recurring slot in their game-day rotation.",
-      "heroImageUrl": "/ph/p8.svg",
+      "heroImageUrl": "/photo/drink-03.webp",
       "heroImageAlt": "Marcus Vale — Tidewell"
     },
     {
       "name": "Zestly",
       "description": "National Zestly campaigns — suiting up in the gladiator arena and crashing tailgates in matching blue jumpsuits.",
-      "heroImageUrl": "/ph/p8.svg",
+      "heroImageUrl": "/cut/partner-zestly.webp",
       "heroImageAlt": "Marcus Vale in the blue Zestly jumpsuit"
     },
     {
       "name": "Oatfield Foods",
       "description": "Cereal-box royalty — Honey Crunch Squares covers, the limited-edition Shuffle Crunch, Marcus's own Vale Mix, and aisle-side spots.",
-      "heroImageUrl": "/ph/p1.svg",
+      "heroImageUrl": "/cut/bowl.webp",
       "heroImageAlt": "Marcus Vale's Oatfield Foods cereal boxes — Honey Crunch Squares, Vale Mix, and Shuffle Crunch"
     },
     {
       "name": "Optara",
       "description": "Lifestyle and performance eyewear collaboration with Optara, from training visors to off-field shades.",
-      "heroImageUrl": "/ph/p4.svg",
+      "heroImageUrl": "/cut/partner-optara.webp",
       "heroImageAlt": "Optara"
     },
     {
       "name": "Pulsewave",
       "description": "Game-day arrivals run through Pulsewave — headphone campaigns and the custom iced-out pairs Marcus wears through the tunnel.",
-      "heroImageUrl": "/ph/p4.svg",
+      "heroImageUrl": "/cut/headphones.webp",
       "heroImageAlt": "Crystal-studded Pulsewave Studio headphones with white sherpa ear cushions"
     }
   ],

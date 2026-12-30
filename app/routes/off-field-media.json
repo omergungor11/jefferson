@@ -10,13 +10,13 @@
         "alt": "StreamLoop"
       },
       "media": {
-        "src": "/ph/p4.svg",
+        "src": "/photo/game-22.webp",
         "width": 1456,
         "height": 781,
-        "alt": "Marcus Vale at a series premiere (illustration)",
+        "alt": "Marcus Vale at a series premiere",
         "caption": "One of five pass-catchers profiled in “Catch Season” — eight episodes following his 2023 season, streaming on StreamLoop.",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-c.mp4"
+        "loopUrl": "/media/clip-07.mp4",
+        "playUrl": "/media/clip-07.mp4"
       }
     },
     {
@@ -29,14 +29,14 @@
         "alt": "Arena Net Cover Story"
       },
       "media": {
-        "src": "/ph/p2.svg",
+        "src": "/photo/life-14.webp",
         "width": 1456,
         "height": 819,
-        "alt": "Marcus Vale on a magazine-cover set (illustration)",
+        "alt": "Marcus Vale on a magazine-cover set",
         "caption": "Twice an Arena Net Cover Story — the 2022 original on the shuffle era, then relaunching the franchise with a fellow star in 2024, recreating a classic magazine cover.",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "loopUrl": "/media/kb-life-14.mp4",
+        "playUrl": "/media/kb-life-14.mp4",
+        "playPhoneUrl": "/media/kb-life-14.mp4"
       }
     },
     {
@@ -50,13 +50,13 @@
       },
       "logoText": "Skyreel",
       "media": {
-        "src": "/ph/p8.svg",
+        "src": "/photo/studio-02.webp",
         "width": 1456,
         "height": 819,
-        "alt": "Key art for “The Stand-Ins” (illustration)",
+        "alt": "Key art for “The Stand-Ins”",
         "caption": "Buried under movie-grade prosthetics for “The Stand-Ins” — going undercover to prank unsuspecting fans on Skyreel.",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-a.mp4"
+        "loopUrl": "/media/kb-studio-02.mp4",
+        "playUrl": "/media/kb-studio-02.mp4"
       }
     },
     {
@@ -70,13 +70,13 @@
       },
       "logoText": "Wanderly",
       "media": {
-        "src": "/ph/p6.svg",
+        "src": "/photo/life-06.webp",
         "width": 1280,
         "height": 720,
-        "alt": "A holiday tour scene (illustration)",
+        "alt": "A holiday tour scene",
         "caption": "A mother-son holiday with Wanderly — a private museum tour and vintage-car laps through the old town.",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-c.mp4"
+        "loopUrl": "/media/kb-life-06.mp4",
+        "playUrl": "/media/kb-life-06.mp4"
       }
     },
     {
@@ -90,14 +90,14 @@
       },
       "logoText": "SFC",
       "media": {
-        "src": "/ph/p3.svg",
+        "src": "/photo/field-01.webp",
         "width": 1280,
         "height": 720,
-        "alt": "Title card for “Beyond the Border” (illustration)",
+        "alt": "Title card for “Beyond the Border”",
         "caption": "Fronting the circuit's “Beyond the Border” series — an all-access ambassador trip as the league pushes overseas.",
-        "loopUrl": "/media/loop-a.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "loopUrl": "/media/clip-04.mp4",
+        "playUrl": "/media/clip-04.mp4",
+        "playPhoneUrl": "/media/clip-04.mp4"
       }
     },
     {
@@ -111,14 +111,14 @@
       },
       "logoText": "Gentry",
       "media": {
-        "src": "/ph/p6.svg",
+        "src": "/photo/life-17.webp",
         "width": 1600,
         "height": 1066,
-        "alt": "Marcus Vale in an editorial studio shoot (illustration)",
+        "alt": "Marcus Vale in an editorial studio shoot",
         "caption": "A recurring Gentry Sports subject — sit-downs, quick-fire lists, and the tunnel-fit breakdown that crowned him the circuit's best-dressed.",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-b.mp4"
+        "loopUrl": "/media/kb-life-17.mp4",
+        "playUrl": "/media/kb-life-17.mp4",
+        "playPhoneUrl": "/media/kb-life-17.mp4"
       }
     },
     {
@@ -132,13 +132,13 @@
       },
       "logoText": "Northform",
       "media": {
-        "src": "/ph/p1.svg",
+        "src": "/photo/camp-06.webp",
         "width": 1500,
         "height": 1125,
-        "alt": "Marcus Vale hosting a youth camp (illustration)",
+        "alt": "Marcus Vale hosting a youth camp",
         "caption": "Fronted Northform's revived “Protect the Yard” film, shot in his hometown, and the Lift Off community films that followed.",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-a.mp4"
+        "loopUrl": "/media/kb-camp-06.mp4",
+        "playUrl": "/media/kb-camp-06.mp4"
       }
     },
     {
@@ -152,14 +152,14 @@
       },
       "logoText": "League Films",
       "media": {
-        "src": "/ph/p2.svg",
+        "src": "/photo/life-04.webp",
         "width": 1121,
         "height": 1400,
-        "alt": "Black-and-white portrait (illustration)",
+        "alt": "Black-and-white portrait",
         "caption": "“A Season in Focus: Origins” (2024) — League Films on the climb from two-star recruit to the most productive young receiver in circuit history.",
-        "loopUrl": "/media/loop-c.mp4",
-        "playUrl": "/media/loop-a.mp4",
-        "playPhoneUrl": "/media/loop-a.mp4"
+        "loopUrl": "/media/kb-life-04.mp4",
+        "playUrl": "/media/kb-life-04.mp4",
+        "playPhoneUrl": "/media/kb-life-04.mp4"
       }
     },
     {
@@ -173,57 +173,57 @@
       },
       "logoText": "League Films",
       "media": {
-        "src": "/ph/p4.svg",
+        "src": "/photo/game-11.webp",
         "width": 1200,
         "height": 1500,
-        "alt": "Marcus Vale at an event appearance (illustration)",
+        "alt": "Marcus Vale at an event appearance",
         "caption": "A recurring League Films Wired Up favorite — wired for Monday night games and the sideline moments that keep going viral.",
-        "loopUrl": "/media/loop-b.mp4",
-        "playUrl": "/media/loop-c.mp4",
-        "playPhoneUrl": "/media/loop-c.mp4"
+        "loopUrl": "/media/clip-08.mp4",
+        "playUrl": "/media/clip-08.mp4",
+        "playPhoneUrl": "/media/clip-08.mp4"
       }
     }
   ],
   "appearances": [
     {
       "title": "Marcus Vale on The Sideline Show",
-      "video": "/media/loop-a.mp4",
-      "poster": "/ph/p7.svg"
+      "video": "/media/clip-05.mp4",
+      "poster": "/photo/talk-01.webp"
     },
     {
       "title": "Marcus Vale interviewed on The Morning Huddle",
-      "video": "/media/loop-b.mp4",
-      "poster": "/ph/p3.svg"
+      "video": "/media/clip-08.mp4",
+      "poster": "/photo/talk-02.webp"
     },
     {
       "title": "Marcus Vale on The Late Route Show",
-      "video": "/media/loop-c.mp4",
-      "poster": "/ph/p5.svg"
+      "video": "/media/clip-03.mp4",
+      "poster": "/photo/game-20.webp"
     },
     {
       "title": "Marcus Vale in a Sunday Conversation",
-      "video": "/media/loop-a.mp4",
-      "poster": "/ph/p2.svg"
+      "video": "/media/clip-06.mp4",
+      "poster": "/photo/life-13.webp"
     },
     {
       "title": "Marcus Vale weighing in on Arena Net",
-      "video": "/media/loop-c.mp4",
-      "poster": "/ph/p5.svg"
+      "video": "/media/clip-02.mp4",
+      "poster": "/photo/game-12.webp"
     },
     {
       "title": "Marcus Vale on Gridiron Talk",
-      "video": "/media/loop-b.mp4",
-      "poster": "/ph/p8.svg"
+      "video": "/media/clip-07.mp4",
+      "poster": "/photo/field-03.webp"
     },
     {
       "title": "Marcus Vale breaking down the Tidewolves quarterbacks for the Daily Ledger",
-      "video": "/media/loop-a.mp4",
-      "poster": "/ph/p6.svg"
+      "video": "/media/clip-04.mp4",
+      "poster": "/photo/talk-01.webp"
     },
     {
       "title": "Marcus Vale on episode four of the Field Notes podcast",
-      "video": "/media/loop-c.mp4",
-      "poster": "/ph/p4.svg"
+      "video": "/media/clip-01.mp4",
+      "poster": "/photo/life-11.webp"
     }
   ]
 }
