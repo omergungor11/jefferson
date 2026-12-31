@@ -5,6 +5,7 @@ import { SiteShell } from './site-shell';
 import SiteTransition from './site-transition';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: { default: 'Justin Jefferson', template: '%s · Justin Jefferson' },
   description: 'Explore the world of Justin Jefferson, on and off the field.',
   icons: { icon: '/home/logo.svg' },
